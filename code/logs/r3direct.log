@@ -1,0 +1,5 @@
+K4-type: Markov + 3 with double arrows 0=>3=>1; x_0; T=(0, 3, 1, 0, 3); principal: 1241 terms, all coefficients in N[v^+-1]: True (2.5s)
+K4-type: Markov + 3 with double arrows 0=>3=>1; x_0; T=(0, 3, 1, 0, 3): coefficient-free quantization not available (det B = 0)
+K4-type: Markov + 3 with double arrows 0=>3=>1; x_0; T=(0, 3, 1, 3, 0); principal: 751 terms, all coefficients in N[v^+-1]: True (0.7s)
+K4-type: Markov + 3 with double arrows 0=>3=>1; x_0; T=(0, 3, 1, 3, 0): coefficient-free quantization not available (det B = 0)
+(stopped by hand at T=(1,0,3,2,0,3), principal, after about 20 CPU minutes)

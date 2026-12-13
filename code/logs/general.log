@@ -1,0 +1,17 @@
+Part 1: P(d,e,K,sigma) Laurent and positive iff sigma/g in <d/g,e/g>: 19734 cases, d,e<=12, K in lcm*{1,2,3}, 0<sigma<=60
+  sample negative cases (d,e,K,sigma,min coeff): [(2, 3, 6, 1, -1), (2, 5, 10, 1, -1), (2, 5, 10, 3, -1), (2, 7, 14, 1, -1)]
+Part 1b: first-order middle coefficient equals sign(sigma)P(d,e,K,|sigma|) in the integral adjoint computation: 882 test exponents
+widths 2,3 K=6: rays 6, packets 7, semigroup sigmas positive 143, gap sigmas with a negative coefficient 3; first gap witness ((1, 1), 1, 1, {-2: 1, 0: -1, 2: 1})
+widths 3,2 K=6: rays 6, packets 7, semigroup sigmas positive 143, gap sigmas with a negative coefficient 3; first gap witness ((1, 1), 1, 1, {-2: 1, 0: -1, 2: 1})
+widths 2,5 K=10: rays 7, packets 8, semigroup sigmas positive 184, gap sigmas with a negative coefficient 10; first gap witness ((1, 1), 1, 1, {-4: 1, -2: -1, 0: 1, 2: -1, 4: 1})
+widths 4,6 K=12: rays 6, packets 7, semigroup sigmas positive 64, gap sigmas with a negative coefficient 3; first gap witness ((1, 1), 2, 1, {-4: 1, 0: -1, 4: 1})
+widths 3,4 K=12: rays 8, packets 9, semigroup sigmas positive 161, gap sigmas with a negative coefficient 13; first gap witness ((1, 1), 1, 1, {-6: 1, -4: -1, 0: 1, 4: -1, 6: 1})
+widths 6,10 K=30: rays 8, packets 9, semigroup sigmas positive 66, gap sigmas with a negative coefficient 24; first gap witness ((1, 1), 2, 1, {-16: 1, -12: -1, -4: 1, 0: -1, 4: 1, 12: -1, 16: 1})
+widths 6,15 K=30: rays 7, packets 8, semigroup sigmas positive 39, gap sigmas with a negative coefficient 10; first gap witness ((1, 1), 3, 1, {-12: 1, -6: -1, 0: 1, 6: -1, 12: 1})
+widths 4,10 K=20: rays 7, packets 8, semigroup sigmas positive 73, gap sigmas with a negative coefficient 10; first gap witness ((1, 1), 2, 1, {-8: 1, -4: -1, 0: 1, 4: -1, 8: 1})
+widths 1,6 K=6: rays 5, packets 6, semigroup sigmas positive 105, gap sigmas with a negative coefficient 0; first gap witness None
+widths 2,4 K=4: rays 2, packets 3, semigroup sigmas positive 30, gap sigmas with a negative coefficient 0; first gap witness None
+widths 6,1 K=6: rays 5, packets 6, semigroup sigmas positive 105, gap sigmas with a negative coefficient 0; first gap witness None
+widths 5,3 K=15: rays 8, packets 9, semigroup sigmas positive 178, gap sigmas with a negative coefficient 24; first gap witness ((1, 1), 1, 1, {-8: 1, -6: -1, -2: 1, 0: -1, 2: 1, 6: -1, 8: 1})
+Part 2/3 through height 5: 469 interior rays, 529 packets reconstructed as bar-invariant positive double strings; 8534 (ray, sigma) pairs in the ray semigroup all positive; 569 gap pairs with a negative coefficient.
+python3 general.py 5  429.19s user 0.54s system 99% cpu 7:10.04 total

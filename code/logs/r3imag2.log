@@ -1,0 +1,11 @@
+k=+0: B_t = [[0, -2], [3, 0]], d-vector of G in t_k = (1, 1), |G| = 3, positive: True
+k=-1: B_t = [[0, 2], [-3, 0]], d-vector of G in t_k = (1, 2), |G| = 4, positive: True
+k=+1: B_t = [[0, 2], [-3, 0]], d-vector of G in t_k = (1, 1), |G| = 3, positive: True
+k=-2: B_t = [[0, -2], [3, 0]], d-vector of G in t_k = (3, 2), |G| = 7, positive: True
+k=+2: B_t = [[0, -2], [3, 0]], d-vector of G in t_k = (1, 2), |G| = 4, positive: True
+k=-3: B_t = [[0, 2], [-3, 0]], d-vector of G in t_k = (3, 7), |G| = 17, positive: True
+k=+3: B_t = [[0, 2], [-3, 0]], d-vector of G in t_k = (3, 2), |G| = 7, positive: True
+k=-4: B_t = [[0, -2], [3, 0]], d-vector of G in t_k = (11, 7), |G| = 49, positive: True
+k=+4: B_t = [[0, -2], [3, 0]], d-vector of G in t_k = (3, 7), |G| = 17, positive: True
+k=-5: B_t = [[0, 2], [-3, 0]], d-vector of G in t_k = (11, 26), |G| = 163, positive: True
+k=+5: B_t = [[0, 2], [-3, 0]], d-vector of G in t_k = (11, 7), |G| = 49, positive: True

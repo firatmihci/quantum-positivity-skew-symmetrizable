@@ -1,0 +1,51 @@
+== acyclic core of cycle D=(2,3,1): radius 6, 110 seeds
+acyclic core of cycle D=(2,3,1); x = x_0(S0); radius 6: 110 seeds; rounds 2; rank3 rule False; optimistic False; 0.0s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (3, 3), 2: (6, 6), 3: (10, 10), 4: (16, 16), 5: (27, 27), 6: (47, 46)}
+   underived: 1; first examples (word S0->T, distance to star(x)): [((0, 2, 0, 1, 2, 0), 5)]
+acyclic core of cycle D=(2,3,1); x = x_1(S0); radius 6: 110 seeds; rounds 2; rank3 rule False; optimistic False; 0.0s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (3, 3), 2: (6, 6), 3: (10, 10), 4: (16, 16), 5: (27, 27), 6: (47, 47)}
+acyclic core of cycle D=(2,3,1); x = x_2(S0); radius 6: 110 seeds; rounds 2; rank3 rule False; optimistic False; 0.0s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (3, 3), 2: (6, 6), 3: (10, 10), 4: (16, 16), 5: (27, 27), 6: (47, 45)}
+   underived: 2; first examples (word S0->T, distance to star(x)): [((2, 0, 1, 2, 0, 1), 6), ((2, 0, 1, 2, 1, 0), 6)]
+== acyclic linear 0->1->2, D=(2,3,1), weights (3,2),(1,3): radius 6, 110 seeds
+acyclic linear 0->1->2, D=(2,3,1), weights (3,2),(1,3); x = x_0(S0); radius 6: 110 seeds; rounds 3; rank3 rule False; optimistic False; 0.0s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (3, 3), 2: (5, 5), 3: (9, 9), 4: (15, 15), 5: (26, 26), 6: (51, 51)}
+acyclic linear 0->1->2, D=(2,3,1), weights (3,2),(1,3); x = x_1(S0); radius 6: 110 seeds; rounds 2; rank3 rule False; optimistic False; 0.0s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (3, 3), 2: (5, 5), 3: (9, 9), 4: (15, 15), 5: (26, 26), 6: (51, 51)}
+acyclic linear 0->1->2, D=(2,3,1), weights (3,2),(1,3); x = x_2(S0); radius 6: 110 seeds; rounds 2; rank3 rule False; optimistic False; 0.0s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (3, 3), 2: (5, 5), 3: (9, 9), 4: (15, 15), 5: (26, 25), 6: (51, 47)}
+   underived: 5; first examples (word S0->T, distance to star(x)): [((2, 1, 0, 1, 2), 5), ((2, 1, 0, 1, 0, 2), 6), ((2, 1, 0, 1, 2, 0), 6)]
+== acyclic triangle 0->1,0->2,1->2 skew-sym (2,2,2): radius 6, 190 seeds
+acyclic triangle 0->1,0->2,1->2 skew-sym (2,2,2); x = x_0(S0); radius 6: 190 seeds; rounds 2; rank3 rule False; optimistic False; 0.0s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (3, 3), 2: (6, 6), 3: (12, 12), 4: (24, 24), 5: (48, 46), 6: (96, 90)}
+   underived: 8; first examples (word S0->T, distance to star(x)): [((0, 1, 2, 0, 1), 5), ((0, 1, 2, 1, 0), 5), ((0, 1, 2, 0, 1, 0), 6)]
+acyclic triangle 0->1,0->2,1->2 skew-sym (2,2,2); x = x_1(S0); radius 6: 190 seeds; rounds 2; rank3 rule False; optimistic False; 0.0s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (3, 3), 2: (6, 6), 3: (12, 12), 4: (24, 24), 5: (48, 48), 6: (96, 92)}
+   underived: 4; first examples (word S0->T, distance to star(x)): [((0, 1, 2, 0, 1, 2), 5), ((0, 1, 2, 0, 2, 1), 5), ((2, 1, 0, 2, 0, 1), 5)]
+acyclic triangle 0->1,0->2,1->2 skew-sym (2,2,2); x = x_2(S0); radius 6: 190 seeds; rounds 2; rank3 rule False; optimistic False; 0.0s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (3, 3), 2: (6, 6), 3: (12, 12), 4: (24, 24), 5: (48, 46), 6: (96, 90)}
+   underived: 8; first examples (word S0->T, distance to star(x)): [((2, 1, 0, 1, 2), 5), ((2, 1, 0, 2, 1), 5), ((2, 1, 0, 1, 0, 2), 6)]
+== acyclic triangle D=(1,2,3): radius 6, 145 seeds
+acyclic triangle D=(1,2,3); x = x_0(S0); radius 6: 145 seeds; rounds 2; rank3 rule False; optimistic False; 0.0s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (3, 3), 2: (6, 6), 3: (11, 11), 4: (19, 19), 5: (36, 34), 6: (69, 64)}
+   underived: 7; first examples (word S0->T, distance to star(x)): [((0, 1, 2, 0, 1), 5), ((0, 1, 2, 1, 0), 5), ((0, 1, 2, 0, 1, 0), 6)]
+acyclic triangle D=(1,2,3); x = x_1(S0); radius 6: 145 seeds; rounds 2; rank3 rule False; optimistic False; 0.0s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (3, 3), 2: (6, 6), 3: (11, 11), 4: (19, 19), 5: (36, 36), 6: (69, 65)}
+   underived: 4; first examples (word S0->T, distance to star(x)): [((0, 1, 2, 0, 1, 2), 5), ((0, 1, 2, 0, 2, 1), 5), ((2, 1, 0, 2, 0, 1), 5)]
+acyclic triangle D=(1,2,3); x = x_2(S0); radius 6: 145 seeds; rounds 2; rank3 rule False; optimistic False; 0.0s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (3, 3), 2: (6, 6), 3: (11, 11), 4: (19, 19), 5: (36, 36), 6: (69, 67)}
+   underived: 2; first examples (word S0->T, distance to star(x)): [((2, 1, 0, 2, 0, 1), 6), ((2, 1, 0, 2, 1, 0), 6)]
+== cyclic D=(2,3,6) (control: mutation-cyclic): radius 6, 190 seeds
+cyclic D=(2,3,6) (control: mutation-cyclic); x = x_0(S0); radius 6: 190 seeds; rounds 2; rank3 rule False; optimistic False; 0.0s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (3, 3), 2: (6, 6), 3: (12, 12), 4: (24, 24), 5: (48, 48), 6: (96, 96)}
+cyclic D=(2,3,6) (control: mutation-cyclic); x = x_1(S0); radius 6: 190 seeds; rounds 2; rank3 rule False; optimistic False; 0.0s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (3, 3), 2: (6, 6), 3: (12, 12), 4: (24, 24), 5: (48, 48), 6: (96, 96)}
+cyclic D=(2,3,6) (control: mutation-cyclic); x = x_2(S0); radius 6: 190 seeds; rounds 2; rank3 rule False; optimistic False; 0.0s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (3, 3), 2: (6, 6), 3: (12, 12), 4: (24, 24), 5: (48, 48), 6: (96, 96)}
+== Markov (control): radius 6, 190 seeds
+Markov (control); x = x_0(S0); radius 6: 190 seeds; rounds 2; rank3 rule False; optimistic False; 0.0s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (3, 3), 2: (6, 6), 3: (12, 12), 4: (24, 24), 5: (48, 48), 6: (96, 96)}
+Markov (control); x = x_1(S0); radius 6: 190 seeds; rounds 2; rank3 rule False; optimistic False; 0.0s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (3, 3), 2: (6, 6), 3: (12, 12), 4: (24, 24), 5: (48, 48), 6: (96, 96)}
+Markov (control); x = x_2(S0); radius 6: 190 seeds; rounds 2; rank3 rule False; optimistic False; 0.0s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (3, 3), 2: (6, 6), 3: (12, 12), 4: (24, 24), 5: (48, 48), 6: (96, 96)}

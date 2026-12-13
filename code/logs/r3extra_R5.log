@@ -1,0 +1,50 @@
+acyclic core of cycle D=(2,3,1); x = x_0(S0); radius 5: 63 seeds; chains 58 ({'in span': 18, 'vertex checks': 1}); vertex rule True; rounds 2; expansions 0.0s, total 0.0s; expanded in 30 seeds, max |x_u| = 93
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (3, 3), 2: (6, 6), 3: (10, 10), 4: (16, 16), 5: (27, 27)}
+acyclic core of cycle D=(2,3,1); x = x_1(S0); radius 5: 63 seeds; chains 58 ({'in span': 18}); vertex rule True; rounds 2; expansions 0.0s, total 0.0s; expanded in 29 seeds, max |x_u| = 420
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (3, 3), 2: (6, 6), 3: (10, 10), 4: (16, 16), 5: (27, 27)}
+acyclic core of cycle D=(2,3,1); x = x_2(S0); radius 5: 63 seeds; chains 58 ({'in span': 18, 'vertex checks': 1}); vertex rule True; rounds 2; expansions 0.0s, total 0.0s; expanded in 29 seeds, max |x_u| = 13
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (3, 3), 2: (6, 6), 3: (10, 10), 4: (16, 16), 5: (27, 27)}
+acyclic linear 0->1->2, D=(2,3,1); x = x_0(S0); radius 5: 59 seeds; chains 56 ({'in span': 17, 'vertex checks': 1}); vertex rule True; rounds 2; expansions 0.0s, total 0.0s; expanded in 28 seeds, max |x_u| = 128
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (3, 3), 2: (5, 5), 3: (9, 9), 4: (15, 15), 5: (26, 26)}
+acyclic linear 0->1->2, D=(2,3,1); x = x_1(S0); radius 5: 59 seeds; chains 56 ({'in span': 17}); vertex rule True; rounds 2; expansions 0.0s, total 0.1s; expanded in 30 seeds, max |x_u| = 1414
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (3, 3), 2: (5, 5), 3: (9, 9), 4: (15, 15), 5: (26, 26)}
+acyclic linear 0->1->2, D=(2,3,1); x = x_2(S0); radius 5: 59 seeds; chains 56 ({'in span': 17, 'vertex checks': 2}); vertex rule True; rounds 2; expansions 0.0s, total 0.0s; expanded in 27 seeds, max |x_u| = 76
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (3, 3), 2: (5, 5), 3: (9, 9), 4: (15, 15), 5: (26, 26)}
+acyclic triangle skew-sym (2,2,2); x = x_0(S0); radius 5: 94 seeds; chains 96 ({'in span': 23, 'vertex checks': 1}); vertex rule True; rounds 2; expansions 0.0s, total 0.0s; expanded in 40 seeds, max |x_u| = 497
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (3, 3), 2: (6, 6), 3: (12, 12), 4: (24, 24), 5: (48, 48)}
+acyclic triangle skew-sym (2,2,2); x = x_1(S0); radius 5: 94 seeds; chains 96 ({'in span': 23}); vertex rule True; rounds 2; expansions 0.0s, total 0.1s; expanded in 38 seeds, max |x_u| = 1011
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (3, 3), 2: (6, 6), 3: (12, 12), 4: (24, 24), 5: (48, 48)}
+acyclic triangle skew-sym (2,2,2); x = x_2(S0); radius 5: 94 seeds; chains 96 ({'in span': 23, 'vertex checks': 1}); vertex rule True; rounds 2; expansions 0.0s, total 0.0s; expanded in 40 seeds, max |x_u| = 497
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (3, 3), 2: (6, 6), 3: (12, 12), 4: (24, 24), 5: (48, 48)}
+acyclic triangle D=(1,2,3); x = x_0(S0); radius 5: 76 seeds; chains 75 ({'in span': 21, 'vertex checks': 1}); vertex rule True; rounds 2; expansions 0.0s, total 0.0s; expanded in 34 seeds, max |x_u| = 274
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (3, 3), 2: (6, 6), 3: (11, 11), 4: (19, 19), 5: (36, 36)}
+acyclic triangle D=(1,2,3); x = x_1(S0); radius 5: 76 seeds; chains 75 ({'in span': 21}); vertex rule True; rounds 2; expansions 0.0s, total 0.1s; expanded in 33 seeds, max |x_u| = 1767
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (3, 3), 2: (6, 6), 3: (11, 11), 4: (19, 19), 5: (36, 36)}
+acyclic triangle D=(1,2,3); x = x_2(S0); radius 5: 76 seeds; chains 75 ({'in span': 21}); vertex rule True; rounds 2; expansions 0.0s, total 0.0s; expanded in 36 seeds, max |x_u| = 1834
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (3, 3), 2: (6, 6), 3: (11, 11), 4: (19, 19), 5: (36, 36)}
+triple 3-cycle (skew-sym, wild chains); x = x_0(S0); radius 5: 94 seeds; chains 96 ({'in span': 23}); vertex rule True; rounds 2; expansions 0.0s, total 0.7s; expanded in 38 seeds, max |x_u| = 4144
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (3, 3), 2: (6, 6), 3: (12, 12), 4: (24, 24), 5: (48, 48)}
+triple 3-cycle (skew-sym, wild chains); x = x_1(S0); radius 5: 94 seeds; chains 96 ({'in span': 23}); vertex rule True; rounds 2; expansions 0.0s, total 0.7s; expanded in 38 seeds, max |x_u| = 4144
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (3, 3), 2: (6, 6), 3: (12, 12), 4: (24, 24), 5: (48, 48)}
+triple 3-cycle (skew-sym, wild chains); x = x_2(S0); radius 5: 94 seeds; chains 96 ({'in span': 23}); vertex rule True; rounds 2; expansions 0.0s, total 0.7s; expanded in 38 seeds, max |x_u| = 4144
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (3, 3), 2: (6, 6), 3: (12, 12), 4: (24, 24), 5: (48, 48)}
+triple 3-cycle + 3->0; x = x_0(S0); radius 5: 234 seeds; chains 393 ({'in span': 86}); vertex rule True; rounds 2; expansions 0.0s, total 0.8s; expanded in 73 seeds, max |x_u| = 4144
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (23, 23), 4: (55, 55), 5: (141, 141)}
+triple 3-cycle + 3->0; x = x_1(S0); radius 5: 234 seeds; chains 393 ({'in span': 80}); vertex rule True; rounds 2; expansions 0.0s, total 0.8s; expanded in 68 seeds, max |x_u| = 4144
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (23, 23), 4: (55, 55), 5: (141, 141)}
+triple 3-cycle + 3->0; x = x_2(S0); radius 5: 234 seeds; chains 393 ({'in span': 79}); vertex rule True; rounds 2; expansions 0.0s, total 0.8s; expanded in 64 seeds, max |x_u| = 4144
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (23, 23), 4: (55, 55), 5: (141, 141)}
+triple 3-cycle + 3->0; x = x_3(S0); radius 5: 234 seeds; chains 393 ({'in span': 68, 'vertex checks': 2}); vertex rule True; rounds 2; expansions 0.0s, total 0.0s; expanded in 47 seeds, max |x_u| = 275
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (23, 23), 4: (55, 55), 5: (141, 141)}
+acyclic triple Kronecker + vertex 0->2; x = x_0(S0); radius 5: 38 seeds; chains 33 ({'in span': 11}); vertex rule True; rounds 2; expansions 0.0s, total 0.0s; expanded in 18 seeds, max |x_u| = 100
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (3, 3), 2: (5, 5), 3: (6, 6), 4: (9, 9), 5: (14, 14)}
+acyclic triple Kronecker + vertex 0->2; x = x_1(S0); radius 5: 38 seeds; chains 33 ({'in span': 11}); vertex rule True; rounds 2; expansions 0.0s, total 0.0s; expanded in 16 seeds, max |x_u| = 193
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (3, 3), 2: (5, 5), 3: (6, 6), 4: (9, 9), 5: (14, 14)}
+acyclic triple Kronecker + vertex 0->2; x = x_2(S0); radius 5: 38 seeds; chains 33 ({'in span': 11}); vertex rule True; rounds 2; expansions 0.0s, total 0.0s; expanded in 13 seeds, max |x_u| = 20
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (3, 3), 2: (5, 5), 3: (6, 6), 4: (9, 9), 5: (14, 14)}
+wild (2,3)-edge D=(3,2,1) path; x = x_0(S0); radius 5: 50 seeds; chains 47 ({'in span': 15, 'vertex checks': 1}); vertex rule True; rounds 2; expansions 0.0s, total 0.0s; expanded in 26 seeds, max |x_u| = 208
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (3, 3), 2: (5, 5), 3: (8, 8), 4: (12, 12), 5: (21, 21)}
+wild (2,3)-edge D=(3,2,1) path; x = x_1(S0); radius 5: 50 seeds; chains 47 ({'in span': 15}); vertex rule True; rounds 2; expansions 0.0s, total 0.0s; expanded in 28 seeds, max |x_u| = 525
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (3, 3), 2: (5, 5), 3: (8, 8), 4: (12, 12), 5: (21, 21)}
+wild (2,3)-edge D=(3,2,1) path; x = x_2(S0); radius 5: 50 seeds; chains 47 ({'in span': 15, 'vertex checks': 1}); vertex rule True; rounds 2; expansions 0.0s, total 0.0s; expanded in 25 seeds, max |x_u| = 51
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (3, 3), 2: (5, 5), 3: (8, 8), 4: (12, 12), 5: (21, 21)}

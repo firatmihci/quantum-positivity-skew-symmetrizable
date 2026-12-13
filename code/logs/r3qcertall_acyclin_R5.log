@@ -1,0 +1,3 @@
+QUANTUM acyclic linear 0->1->2, D=(2,3,1); x_0; radius 5: certified (seeds, certified) by distance {0: (1, 1), 1: (3, 3), 2: (5, 5), 3: (9, 9), 4: (15, 15), 5: (26, 26)}; chains failed [] (627.9s)
+QUANTUM acyclic linear 0->1->2, D=(2,3,1); x_1; radius 5: certified (seeds, certified) by distance {0: (1, 1), 1: (3, 3), 2: (5, 5), 3: (9, 9), 4: (15, 15), 5: (26, 26)}; chains failed [] (602.4s)
+QUANTUM acyclic linear 0->1->2, D=(2,3,1); x_2; radius 5: certified (seeds, certified) by distance {0: (1, 1), 1: (3, 3), 2: (5, 5), 3: (9, 9), 4: (15, 15), 5: (26, 26)}; chains failed [] (598.5s)

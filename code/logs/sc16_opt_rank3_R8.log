@@ -1,0 +1,34 @@
+== K4-type: Markov + 3 with double arrows 0=>3=>1: radius 8, 10660 seeds, BITCAP 2000000
+K4-type: Markov + 3 with double arrows 0=>3=>1; x = x_0(S0); radius 8: 10660 seeds; rounds 2; rank3 rule True; optimistic True; 13.4s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (11, 11), 3: (32, 32), 4: (92, 92), 5: (268, 268), 6: (796, 784), 7: (2372, 2242), 8: (7084, 6214)}
+   underived: 1012; first examples (word S0->T, distance to star(x)): [((0, 1, 2, 3, 0, 2), 6), ((0, 1, 2, 3, 2, 0), 6), ((0, 1, 3, 2, 1, 3), 6)]
+   NN decisions: {'trivial': 1194, 'tropical true': 434, 'tropical false': 192, 'skipped (size)': 64}
+K4-type: Markov + 3 with double arrows 0=>3=>1; x = x_1(S0); radius 8: 10660 seeds; rounds 2; rank3 rule True; optimistic True; 13.5s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (11, 11), 3: (32, 32), 4: (92, 92), 5: (268, 268), 6: (796, 784), 7: (2372, 2242), 8: (7084, 6214)}
+   underived: 1012; first examples (word S0->T, distance to star(x)): [((1, 0, 2, 3, 1, 2), 6), ((1, 0, 2, 3, 2, 1), 6), ((1, 0, 3, 2, 0, 3), 6)]
+   NN decisions: {'trivial': 1194, 'tropical true': 434, 'tropical false': 192, 'skipped (size)': 64}
+K4-type: Markov + 3 with double arrows 0=>3=>1; x = x_2(S0); radius 8: 10660 seeds; rounds 2; rank3 rule True; optimistic True; 14.7s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (11, 11), 3: (32, 32), 4: (92, 92), 5: (268, 268), 6: (796, 790), 7: (2372, 2284), 8: (7084, 6418)}
+   underived: 760; first examples (word S0->T, distance to star(x)): [((2, 0, 1, 3, 1, 2), 6), ((2, 0, 3, 1, 0, 2), 6), ((2, 0, 3, 1, 2, 0), 6)]
+   NN decisions: {'trivial': 1124, 'tropical true': 376, 'tropical false': 176, 'skipped (size)': 12}
+K4-type: Markov + 3 with double arrows 0=>3=>1; x = x_3(S0); radius 8: 10660 seeds; rounds 2; rank3 rule True; optimistic True; 15.0s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (11, 11), 3: (32, 32), 4: (92, 92), 5: (268, 268), 6: (796, 790), 7: (2372, 2288), 8: (7084, 6446)}
+   underived: 728; first examples (word S0->T, distance to star(x)): [((3, 0, 1, 2, 1, 3), 6), ((3, 0, 2, 1, 0, 3), 6), ((3, 0, 2, 1, 3, 0), 6)]
+   NN decisions: {'trivial': 1124, 'tropical true': 340, 'tropical false': 168, 'skipped (size)': 62}
+== Markov D=2 + vertex D=3, 0->3->1: radius 8, 10660 seeds, BITCAP 2000000
+Markov D=2 + vertex D=3, 0->3->1; x = x_0(S0); radius 8: 10660 seeds; rounds 2; rank3 rule True; optimistic True; 13.7s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (11, 11), 3: (32, 32), 4: (92, 92), 5: (268, 268), 6: (796, 784), 7: (2372, 2242), 8: (7084, 6214)}
+   underived: 1012; first examples (word S0->T, distance to star(x)): [((0, 1, 2, 3, 0, 2), 6), ((0, 1, 2, 3, 2, 0), 6), ((0, 1, 3, 2, 1, 3), 6)]
+   NN decisions: {'trivial': 1194, 'tropical true': 420, 'tropical false': 192, 'skipped (size)': 78}
+Markov D=2 + vertex D=3, 0->3->1; x = x_1(S0); radius 8: 10660 seeds; rounds 2; rank3 rule True; optimistic True; 13.6s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (11, 11), 3: (32, 32), 4: (92, 92), 5: (268, 268), 6: (796, 784), 7: (2372, 2242), 8: (7084, 6214)}
+   underived: 1012; first examples (word S0->T, distance to star(x)): [((1, 0, 2, 3, 1, 2), 6), ((1, 0, 2, 3, 2, 1), 6), ((1, 0, 3, 2, 0, 3), 6)]
+   NN decisions: {'trivial': 1194, 'tropical true': 420, 'tropical false': 192, 'skipped (size)': 78}
+Markov D=2 + vertex D=3, 0->3->1; x = x_2(S0); radius 8: 10660 seeds; rounds 2; rank3 rule True; optimistic True; 14.8s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (11, 11), 3: (32, 32), 4: (92, 92), 5: (268, 268), 6: (796, 790), 7: (2372, 2284), 8: (7084, 6422)}
+   underived: 756; first examples (word S0->T, distance to star(x)): [((2, 0, 1, 3, 1, 2), 6), ((2, 0, 3, 1, 0, 2), 6), ((2, 0, 3, 1, 2, 0), 6)]
+   NN decisions: {'trivial': 1124, 'tropical true': 374, 'tropical false': 174, 'skipped (size)': 16}
+Markov D=2 + vertex D=3, 0->3->1; x = x_3(S0); radius 8: 10660 seeds; rounds 2; rank3 rule True; optimistic True; 33.7s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (11, 11), 3: (32, 32), 4: (92, 92), 5: (268, 268), 6: (796, 790), 7: (2372, 2288), 8: (7084, 6446)}
+   underived: 728; first examples (word S0->T, distance to star(x)): [((3, 0, 1, 2, 1, 3), 6), ((3, 0, 2, 1, 0, 3), 6), ((3, 0, 2, 1, 3, 0), 6)]
+   NN decisions: {'trivial': 1124, 'tropical true': 322, 'tropical false': 168, 'skipped (size)': 80}

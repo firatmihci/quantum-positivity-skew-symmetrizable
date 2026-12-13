@@ -1,0 +1,23 @@
+base seed S0 = T [0, 3, 4, 3, 0] ; x = x_0(S0)
+rank 5: Markov D=2 + 3 (D=3) + 4 (D=1) x = x_0(S0); T reached by (0, 3, 4, 3, 0); representative word (0, 3, 4, 3, 0); distance to star(x) 5; derived: True
+(0, 3, 4, 3, 0): move from (0, 3, 4, 3, 4) labels (0, 4)
+   (0, 3, 4, 3, 4): move from (0,) labels (3, 4)
+      (0,): base chain from () labels (0, 1)
+      (0, 3): base chain from () labels (0, 3)
+      (0, 4): base chain from () labels (0, 4)
+   (0, 3, 4, 3, 0, 4): move from (0, 4, 3, 4) labels (0, 3)
+      (0, 4, 3, 4): move from (0,) labels (3, 4)
+      (0, 4, 3, 4, 0): move from (0, 4, 3) labels (0, 4)
+         (0, 4, 3): move from (0,) labels (3, 4)
+         (0, 4, 3, 0): move from (0, 4) labels (0, 3)
+            (0, 4, 0): base chain from () labels (0, 4)
+   (0, 3, 4, 3): move from (0,) labels (3, 4)
+   move at (0, 3, 4, 3, 4) labels (0,4): NN by full Laurent polynomial (68 monomials): True
+   move at (0,) labels (3,4): NN by full Laurent polynomial (2 monomials): True
+   move at (0, 4, 3, 4) labels (0,3): NN by full Laurent polynomial (61 monomials): True
+   move at (0,) labels (3,4): NN by full Laurent polynomial (2 monomials): True
+   move at (0, 4, 3) labels (0,4): NN by full Laurent polynomial (31 monomials): True
+   move at (0,) labels (3,4): NN by full Laurent polynomial (2 monomials): True
+   move at (0, 4) labels (0,3): NN by full Laurent polynomial (8 monomials): True
+   move at (0,) labels (3,4): NN by full Laurent polynomial (2 monomials): True
+   all moves verified: True

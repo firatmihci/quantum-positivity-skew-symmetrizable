@@ -1,0 +1,10 @@
+k=+0: |x| = 19, positive: True, 0.0s
+k=+1: |x| = 47, positive: True, 0.0s
+k=-1: |x| = 25, positive: True, 0.0s
+k=+2: |x| = 187, positive: True, 0.0s
+k=-2: |x| = 70, positive: True, 0.0s
+k=+3: |x| = 670, positive: True, 0.6s
+k=-3: |x| = 265, positive: True, 0.1s
+k=+4: |x| = 2426, positive: True, 124.1s
+k=-4: |x| = 938, positive: True, 15.3s
+(stopped by hand after k=-4: k=+-5 too slow)

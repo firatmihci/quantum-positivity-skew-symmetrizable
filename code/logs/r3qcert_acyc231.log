@@ -1,0 +1,6 @@
+acyclic linear; x = x_2(S0); radius 5: 59 seeds; chains 56 ({'in span': 17, 'vertex checks': 2}); vertex rule True; rounds 2; expansions 0.0s, total 0.0s; expanded in 27 seeds, max |x_u| = 76
+derivation tree of T=(2, 1, 0, 1, 2): 3 chains
+  step 1: chain at () labels 0,2: quantum identity True (K=1), 1 monomials, 0 by vertex certificates: CERTIFIED (0.0s)
+  step 5: chain at (2,) labels 0,1: quantum identity True (K=1), 2 monomials, 0 by vertex certificates: CERTIFIED (0.0s)
+  step 17: chain at (2, 1, 0) labels 1,2: quantum identity True (K=2), 4 monomials, 1 by vertex certificates: CERTIFIED (0.0s)
+T = (2, 1, 0, 1, 2) certified: True

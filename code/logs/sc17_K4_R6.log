@@ -1,0 +1,5 @@
+== K4-type: Markov + 3 with double arrows 0=>3=>1: radius 6, 1204 seeds; rank3 False
+  x_0: NN values compared 310 (sc12 undecided 0), disagreements 0; derived sc12-optimistic 1178, bivariate-exact 1178, same set: True; 4.5s
+  x_1: NN values compared 310 (sc12 undecided 0), disagreements 0; derived sc12-optimistic 1178, bivariate-exact 1178, same set: True; 4.7s
+  x_2: NN values compared 272 (sc12 undecided 0), disagreements 0; derived sc12-optimistic 1176, bivariate-exact 1176, same set: True; 4.9s
+  x_3: NN values compared 272 (sc12 undecided 0), disagreements 0; derived sc12-optimistic 1180, bivariate-exact 1180, same set: True; 5.1s

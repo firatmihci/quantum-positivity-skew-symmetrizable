@@ -1,0 +1,194 @@
+Markov + isolated 3; x = x_0(S0); radius 5: 140 seeds; chains 237 (span tested 51: 51 in span, 0 not within K=6); rounds 2; 0.2s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (9, 9), 3: (18, 18), 4: (36, 36), 5: (72, 72)}
+Markov + isolated 3; x = x_1(S0); radius 5: 140 seeds; chains 237 (span tested 51: 51 in span, 0 not within K=6); rounds 2; 0.2s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (9, 9), 3: (18, 18), 4: (36, 36), 5: (72, 72)}
+Markov + isolated 3; x = x_2(S0); radius 5: 140 seeds; chains 237 (span tested 51: 51 in span, 0 not within K=6); rounds 2; 0.2s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (9, 9), 3: (18, 18), 4: (36, 36), 5: (72, 72)}
+Markov + isolated 3; x = x_3(S0); radius 5: 140 seeds; chains 237 (span tested 33: 33 in span, 0 not within K=6); rounds 2; 0.0s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (9, 9), 3: (18, 18), 4: (36, 36), 5: (72, 72)}
+Markov + 3->0; x = x_0(S0); radius 5: 234 seeds; chains 393 (span tested 86: 86 in span, 0 not within K=6); rounds 2; 0.4s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (23, 23), 4: (55, 55), 5: (141, 141)}
+Markov + 3->0; x = x_1(S0); radius 5: 234 seeds; chains 393 (span tested 80: 80 in span, 0 not within K=6); rounds 2; 0.3s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (23, 23), 4: (55, 55), 5: (141, 141)}
+Markov + 3->0; x = x_2(S0); radius 5: 234 seeds; chains 393 (span tested 79: 79 in span, 0 not within K=6); rounds 2; 0.3s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (23, 23), 4: (55, 55), 5: (141, 141)}
+Markov + 3->0; x = x_3(S0); radius 5: 234 seeds; chains 393 (span tested 68: 68 in span, 0 not within K=6); rounds 2; 0.1s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (23, 23), 4: (55, 55), 5: (141, 141)}
+Markov + 0->3->1; x = x_0(S0); radius 5: 300 seeds; chains 507 (span tested 102: 102 in span, 0 not within K=6); rounds 2; 0.4s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (11, 11), 3: (28, 28), 4: (70, 70), 5: (186, 186)}
+Markov + 0->3->1; x = x_1(S0); radius 5: 300 seeds; chains 507 (span tested 102: 102 in span, 0 not within K=6); rounds 2; 0.4s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (11, 11), 3: (28, 28), 4: (70, 70), 5: (186, 186)}
+Markov + 0->3->1; x = x_2(S0); radius 5: 300 seeds; chains 507 (span tested 99: 99 in span, 0 not within K=6); rounds 2; 0.3s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (11, 11), 3: (28, 28), 4: (70, 70), 5: (186, 186)}
+Markov + 0->3->1; x = x_3(S0); radius 5: 300 seeds; chains 507 (span tested 91: 91 in span, 0 not within K=6); rounds 2; 0.1s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (11, 11), 3: (28, 28), 4: (70, 70), 5: (186, 186)}
+Markov + 0->3, 1->3; x = x_0(S0); radius 5: 301 seeds; chains 505 (span tested 102: 102 in span, 0 not within K=6); rounds 2; 0.5s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (11, 11), 3: (27, 27), 4: (69, 69), 5: (189, 189)}
+Markov + 0->3, 1->3; x = x_1(S0); radius 5: 301 seeds; chains 505 (span tested 101: 101 in span, 0 not within K=6); rounds 2; 0.4s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (11, 11), 3: (27, 27), 4: (69, 69), 5: (189, 189)}
+Markov + 0->3, 1->3; x = x_2(S0); radius 5: 301 seeds; chains 505 (span tested 97: 97 in span, 0 not within K=6); rounds 2; 0.3s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (11, 11), 3: (27, 27), 4: (69, 69), 5: (189, 189)}
+Markov + 0->3, 1->3; x = x_3(S0); radius 5: 301 seeds; chains 505 (span tested 90: 90 in span, 0 not within K=6); rounds 2; 0.1s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (11, 11), 3: (27, 27), 4: (69, 69), 5: (189, 189)}
+valued 3-cycle d=(1,1,2) + 3->0; x = x_0(S0); radius 5: 140 seeds; chains 234 (span tested 65: 65 in span, 0 not within K=6); rounds 2; 0.2s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (20, 20), 4: (37, 37), 5: (68, 68)}
+valued 3-cycle d=(1,1,2) + 3->0; x = x_1(S0); radius 5: 140 seeds; chains 234 (span tested 62: 62 in span, 0 not within K=6); rounds 2; 0.1s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (20, 20), 4: (37, 37), 5: (68, 68)}
+valued 3-cycle d=(1,1,2) + 3->0; x = x_2(S0); radius 5: 140 seeds; chains 234 (span tested 58: 58 in span, 0 not within K=6); rounds 2; 0.1s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (20, 20), 4: (37, 37), 5: (68, 68)}
+valued 3-cycle d=(1,1,2) + 3->0; x = x_3(S0); radius 5: 140 seeds; chains 234 (span tested 55: 55 in span, 0 not within K=6); rounds 2; 0.0s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (20, 20), 4: (37, 37), 5: (68, 68)}
+Markov D=2 + vertex D=3, 0->3; x = x_0(S0); radius 5: 288 seeds; chains 481 (span tested 103: 103 in span, 0 not within K=6); rounds 2; 0.9s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (25, 25), 4: (66, 66), 5: (182, 182)}
+Markov D=2 + vertex D=3, 0->3; x = x_1(S0); radius 5: 288 seeds; chains 481 (span tested 90: 90 in span, 0 not within K=6); rounds 2; 0.3s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (25, 25), 4: (66, 66), 5: (182, 182)}
+Markov D=2 + vertex D=3, 0->3; x = x_2(S0); radius 5: 288 seeds; chains 481 (span tested 92: 92 in span, 0 not within K=6); rounds 2; 0.3s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (25, 25), 4: (66, 66), 5: (182, 182)}
+Markov D=2 + vertex D=3, 0->3; x = x_3(S0); radius 5: 288 seeds; chains 481 (span tested 85: 85 in span, 0 not within K=6); rounds 2; 0.3s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (25, 25), 4: (66, 66), 5: (182, 182)}
+Markov D=2 + vertex D=3, 3->0; x = x_0(S0); radius 5: 288 seeds; chains 481 (span tested 103: 103 in span, 0 not within K=6); rounds 2; 0.9s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (25, 25), 4: (66, 66), 5: (182, 182)}
+Markov D=2 + vertex D=3, 3->0; x = x_1(S0); radius 5: 288 seeds; chains 481 (span tested 92: 92 in span, 0 not within K=6); rounds 2; 0.3s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (25, 25), 4: (66, 66), 5: (182, 182)}
+Markov D=2 + vertex D=3, 3->0; x = x_2(S0); radius 5: 288 seeds; chains 481 (span tested 90: 90 in span, 0 not within K=6); rounds 2; 0.3s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (25, 25), 4: (66, 66), 5: (182, 182)}
+Markov D=2 + vertex D=3, 3->0; x = x_3(S0); radius 5: 288 seeds; chains 481 (span tested 85: 85 in span, 0 not within K=6); rounds 2; 0.3s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (25, 25), 4: (66, 66), 5: (182, 182)}
+Markov D=3 + vertex D=2, 0->3; x = x_0(S0); radius 5: 288 seeds; chains 481 (span tested 103: 103 in span, 0 not within K=6); rounds 2; 1.2s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (25, 25), 4: (66, 66), 5: (182, 182)}
+Markov D=3 + vertex D=2, 0->3; x = x_1(S0); radius 5: 288 seeds; chains 481 (span tested 90: 90 in span, 0 not within K=6); rounds 2; 0.3s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (25, 25), 4: (66, 66), 5: (182, 182)}
+Markov D=3 + vertex D=2, 0->3; x = x_2(S0); radius 5: 288 seeds; chains 481 (span tested 92: 92 in span, 0 not within K=6); rounds 2; 0.4s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (25, 25), 4: (66, 66), 5: (182, 182)}
+Markov D=3 + vertex D=2, 0->3; x = x_3(S0); radius 5: 288 seeds; chains 481 (span tested 85: 85 in span, 0 not within K=6); rounds 2; 0.2s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (25, 25), 4: (66, 66), 5: (182, 182)}
+Markov D=2 + vertex D=3, 0->3->1; x = x_0(S0); radius 5: 408 seeds; chains 681 (span tested 126: 126 in span, 0 not within K=6); rounds 2; 1.5s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (11, 11), 3: (32, 32), 4: (92, 92), 5: (268, 268)}
+Markov D=2 + vertex D=3, 0->3->1; x = x_1(S0); radius 5: 408 seeds; chains 681 (span tested 126: 126 in span, 0 not within K=6); rounds 2; 1.4s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (11, 11), 3: (32, 32), 4: (92, 92), 5: (268, 268)}
+Markov D=2 + vertex D=3, 0->3->1; x = x_2(S0); radius 5: 408 seeds; chains 681 (span tested 121: 121 in span, 0 not within K=6); rounds 2; 0.4s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (11, 11), 3: (32, 32), 4: (92, 92), 5: (268, 268)}
+Markov D=2 + vertex D=3, 0->3->1; x = x_3(S0); radius 5: 408 seeds; chains 681 (span tested 121: 121 in span, 0 not within K=6); rounds 2; 7.5s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (11, 11), 3: (32, 32), 4: (92, 92), 5: (268, 268)}
+cyclic D=(2,3,6) rank 3; x = x_0(S0); radius 5: 94 seeds; chains 96 (span tested 23: 23 in span, 0 not within K=6); rounds 2; 0.8s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (3, 3), 2: (6, 6), 3: (12, 12), 4: (24, 24), 5: (48, 48)}
+cyclic D=(2,3,6) rank 3; x = x_1(S0); radius 5: 94 seeds; chains 96 (span tested 23: 23 in span, 0 not within K=6); rounds 2; 0.2s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (3, 3), 2: (6, 6), 3: (12, 12), 4: (24, 24), 5: (48, 48)}
+cyclic D=(2,3,6) rank 3; x = x_2(S0); radius 5: 94 seeds; chains 96 (span tested 23: 23 in span, 0 not within K=6); rounds 2; 8.5s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (3, 3), 2: (6, 6), 3: (12, 12), 4: (24, 24), 5: (48, 48)}
+cyclic D=(2,3,6) + 3 (D_3=1), 3->0; x = x_0(S0); radius 5: 258 seeds; chains 431 (span tested 95: 95 in span, 0 not within K=6); rounds 2; 2.1s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (24, 24), 4: (60, 60), 5: (159, 159)}
+cyclic D=(2,3,6) + 3 (D_3=1), 3->0; x = x_1(S0); radius 5: 258 seeds; chains 431 (span tested 87: 87 in span, 0 not within K=6); rounds 2; 0.8s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (24, 24), 4: (60, 60), 5: (159, 159)}
+cyclic D=(2,3,6) + 3 (D_3=1), 3->0; x = x_2(S0); radius 5: 258 seeds; chains 431 (span tested 85: 85 in span, 0 not within K=6); rounds 2; 20.6s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (24, 24), 4: (60, 60), 5: (159, 159)}
+cyclic D=(2,3,6) + 3 (D_3=1), 3->0; x = x_3(S0); radius 5: 258 seeds; chains 431 (span tested 77: 77 in span, 0 not within K=6); rounds 2; 0.1s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (24, 24), 4: (60, 60), 5: (159, 159)}
+cyclic D=(2,3,6) + 3 (D_3=3), 1->3; x = x_0(S0); radius 5: 234 seeds; chains 393 (span tested 80: 80 in span, 0 not within K=6); rounds 2; 1.8s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (23, 23), 4: (55, 55), 5: (141, 141)}
+cyclic D=(2,3,6) + 3 (D_3=3), 1->3; x = x_1(S0); radius 5: 234 seeds; chains 393 (span tested 86: 86 in span, 0 not within K=6); rounds 2; 0.8s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (23, 23), 4: (55, 55), 5: (141, 141)}
+cyclic D=(2,3,6) + 3 (D_3=3), 1->3; x = x_2(S0); radius 5: 234 seeds; chains 393 (span tested 79: 79 in span, 0 not within K=6); rounds 2; 19.1s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (23, 23), 4: (55, 55), 5: (141, 141)}
+cyclic D=(2,3,6) + 3 (D_3=3), 1->3; x = x_3(S0); radius 5: 234 seeds; chains 393 (span tested 68: 68 in span, 0 not within K=6); rounds 2; 0.1s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (23, 23), 4: (55, 55), 5: (141, 141)}
+cycle D=(2,3,1) + 3, D=(2,3,1,1), 3->2; x = x_0(S0); radius 5: 158 seeds; chains 265 (span tested 61: 61 in span, 0 not within K=6); rounds 2; 0.2s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (21, 21), 4: (41, 41), 5: (81, 81)}
+cycle D=(2,3,1) + 3, D=(2,3,1,1), 3->2; x = x_1(S0); radius 5: 158 seeds; chains 265 (span tested 64: 64 in span, 0 not within K=6); rounds 2; 0.6s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (21, 21), 4: (41, 41), 5: (81, 81)}
+cycle D=(2,3,1) + 3, D=(2,3,1,1), 3->2; x = x_2(S0); radius 5: 158 seeds; chains 265 (span tested 67: 67 in span, 0 not within K=6); rounds 2; 0.1s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (21, 21), 4: (41, 41), 5: (81, 81)}
+cycle D=(2,3,1) + 3, D=(2,3,1,1), 3->2; x = x_3(S0); radius 5: 158 seeds; chains 265 (span tested 54: 54 in span, 0 not within K=6); rounds 2; 0.0s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (21, 21), 4: (41, 41), 5: (81, 81)}
+cycle D=(2,3,1) + 3, D=(2,3,1,2), 0->3; x = x_0(S0); radius 5: 164 seeds; chains 271 (span tested 68: 68 in span, 0 not within K=6); rounds 2; 0.3s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (21, 21), 4: (41, 41), 5: (87, 87)}
+cycle D=(2,3,1) + 3, D=(2,3,1,2), 0->3; x = x_1(S0); radius 5: 164 seeds; chains 271 (span tested 66: 66 in span, 0 not within K=6); rounds 2; 0.6s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (21, 21), 4: (41, 41), 5: (87, 87)}
+cycle D=(2,3,1) + 3, D=(2,3,1,2), 0->3; x = x_2(S0); radius 5: 164 seeds; chains 271 (span tested 62: 62 in span, 0 not within K=6); rounds 2; 0.1s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (21, 21), 4: (41, 41), 5: (87, 87)}
+cycle D=(2,3,1) + 3, D=(2,3,1,2), 0->3; x = x_3(S0); radius 5: 164 seeds; chains 271 (span tested 55: 55 in span, 0 not within K=6); rounds 2; 0.0s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (21, 21), 4: (41, 41), 5: (87, 87)}
+cycle D=(2,3,1) + 3, D=(2,3,1,3), 3->1; x = x_0(S0); radius 5: 178 seeds; chains 297 (span tested 65: 65 in span, 0 not within K=6); rounds 2; 0.2s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (21, 21), 4: (43, 43), 5: (99, 99)}
+cycle D=(2,3,1) + 3, D=(2,3,1,3), 3->1; x = x_1(S0); radius 5: 178 seeds; chains 297 (span tested 72: 72 in span, 0 not within K=6); rounds 2; 0.7s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (21, 21), 4: (43, 43), 5: (99, 99)}
+cycle D=(2,3,1) + 3, D=(2,3,1,3), 3->1; x = x_2(S0); radius 5: 178 seeds; chains 297 (span tested 66: 66 in span, 0 not within K=6); rounds 2; 0.1s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (21, 21), 4: (43, 43), 5: (99, 99)}
+cycle D=(2,3,1) + 3, D=(2,3,1,3), 3->1; x = x_3(S0); radius 5: 178 seeds; chains 297 (span tested 59: 59 in span, 0 not within K=6); rounds 2; 0.1s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (21, 21), 4: (43, 43), 5: (99, 99)}
+D=(2,3,5,1) cycle 0->1->2->0 (weights 6,15,10) + 3->0; x = x_0(S0); radius 5: 258 seeds; chains 431 (span tested 95: 95 in span, 0 not within K=6); rounds 2; 1.1s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (24, 24), 4: (60, 60), 5: (159, 159)}
+D=(2,3,5,1) cycle 0->1->2->0 (weights 6,15,10) + 3->0; x = x_1(S0); radius 5: 258 seeds; chains 431 (span tested 87: 87 in span, 0 not within K=6); rounds 2; 7.0s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (24, 24), 4: (60, 60), 5: (159, 159)}
+D=(2,3,5,1) cycle 0->1->2->0 (weights 6,15,10) + 3->0; x = x_2(S0); radius 5: 258 seeds; chains 431 (span tested 85: 85 in span, 0 not within K=6); rounds 2; 101.1s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (24, 24), 4: (60, 60), 5: (159, 159)}
+D=(2,3,5,1) cycle 0->1->2->0 (weights 6,15,10) + 3->0; x = x_3(S0); radius 5: 258 seeds; chains 431 (span tested 77: 77 in span, 0 not within K=6); rounds 2; 0.1s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (24, 24), 4: (60, 60), 5: (159, 159)}
+D=(2,3,5,1) cycle + 3 joined to 0 and 1; x = x_0(S0); radius 5: 373 seeds; chains 622 (span tested 120: 120 in span, 0 not within K=6); rounds 2; 2.2s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (11, 11), 3: (31, 31), 4: (85, 85), 5: (241, 241)}
+D=(2,3,5,1) cycle + 3 joined to 0 and 1; x = x_1(S0); radius 5: 373 seeds; chains 622 (span tested 122: 122 in span, 0 not within K=6); rounds 2; 23.3s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (11, 11), 3: (31, 31), 4: (85, 85), 5: (241, 241)}
+D=(2,3,5,1) cycle + 3 joined to 0 and 1; x = x_2(S0); radius 5: 373 seeds; chains 622 (span tested 116: 116 in span, 0 not within K=6); rounds 2; 176.0s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (11, 11), 3: (31, 31), 4: (85, 85), 5: (241, 241)}
+D=(2,3,5,1) cycle + 3 joined to 0 and 1; x = x_3(S0); radius 5: 373 seeds; chains 622 (span tested 114: 114 in span, 0 not within K=6); rounds 2; 0.3s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (11, 11), 3: (31, 31), 4: (85, 85), 5: (241, 241)}
+dreaded torus (two triangles on a double arrow); x = x_0(S0); radius 5: 103 seeds; chains 162 (span tested 60: 60 in span, 0 not within K=6); rounds 2; 0.2s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (11, 11), 3: (22, 22), 4: (29, 29), 5: (36, 36)}
+dreaded torus (two triangles on a double arrow); x = x_1(S0); radius 5: 103 seeds; chains 162 (span tested 60: 60 in span, 0 not within K=6); rounds 2; 0.2s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (11, 11), 3: (22, 22), 4: (29, 29), 5: (36, 36)}
+dreaded torus (two triangles on a double arrow); x = x_2(S0); radius 5: 103 seeds; chains 162 (span tested 53: 53 in span, 0 not within K=6); rounds 2; 0.1s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (11, 11), 3: (22, 22), 4: (29, 29), 5: (36, 36)}
+dreaded torus (two triangles on a double arrow); x = x_3(S0); radius 5: 103 seeds; chains 162 (span tested 53: 53 in span, 0 not within K=6); rounds 2; 0.0s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (11, 11), 3: (22, 22), 4: (29, 29), 5: (36, 36)}
+oriented 4-cycle with all double arrows; x = x_0(S0); radius 5: 321 seeds; chains 534 (span tested 109: 109 in span, 0 not within K=6); rounds 2; 0.7s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (28, 28), 4: (74, 74), 5: (204, 204)}
+oriented 4-cycle with all double arrows; x = x_1(S0); radius 5: 321 seeds; chains 534 (span tested 109: 109 in span, 0 not within K=6); rounds 2; 0.6s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (28, 28), 4: (74, 74), 5: (204, 204)}
+oriented 4-cycle with all double arrows; x = x_2(S0); radius 5: 321 seeds; chains 534 (span tested 109: 109 in span, 0 not within K=6); rounds 2; 0.7s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (28, 28), 4: (74, 74), 5: (204, 204)}
+oriented 4-cycle with all double arrows; x = x_3(S0); radius 5: 321 seeds; chains 534 (span tested 109: 109 in span, 0 not within K=6); rounds 2; 0.6s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (28, 28), 4: (74, 74), 5: (204, 204)}
+oriented 4-cycle, single arrows (type D4); x = x_0(S0); radius 5: 49 seeds; chains 66 (span tested 26: 26 in span, 0 not within K=6); rounds 2; 0.0s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (20, 20), 4: (10, 10), 5: (4, 4)}
+oriented 4-cycle, single arrows (type D4); x = x_1(S0); radius 5: 49 seeds; chains 66 (span tested 26: 26 in span, 0 not within K=6); rounds 2; 0.0s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (20, 20), 4: (10, 10), 5: (4, 4)}
+oriented 4-cycle, single arrows (type D4); x = x_2(S0); radius 5: 49 seeds; chains 66 (span tested 26: 26 in span, 0 not within K=6); rounds 2; 0.0s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (20, 20), 4: (10, 10), 5: (4, 4)}
+oriented 4-cycle, single arrows (type D4); x = x_3(S0); radius 5: 49 seeds; chains 66 (span tested 26: 26 in span, 0 not within K=6); rounds 2; 0.0s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (20, 20), 4: (10, 10), 5: (4, 4)}
+A~3 non-oriented 4-cycle; x = x_0(S0); radius 5: 74 seeds; chains 109 (span tested 40: 40 in span, 0 not within K=6); rounds 2; 0.0s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (18, 18), 4: (19, 19), 5: (22, 22)}
+A~3 non-oriented 4-cycle; x = x_1(S0); radius 5: 74 seeds; chains 109 (span tested 41: 41 in span, 0 not within K=6); rounds 2; 0.0s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (18, 18), 4: (19, 19), 5: (22, 22)}
+A~3 non-oriented 4-cycle; x = x_2(S0); radius 5: 74 seeds; chains 109 (span tested 40: 40 in span, 0 not within K=6); rounds 2; 0.0s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (18, 18), 4: (19, 19), 5: (22, 22)}
+A~3 non-oriented 4-cycle; x = x_3(S0); radius 5: 74 seeds; chains 109 (span tested 41: 41 in span, 0 not within K=6); rounds 2; 0.0s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (10, 10), 3: (18, 18), 4: (19, 19), 5: (22, 22)}
+K4-type: Markov + 3 with double arrows 0=>3=>1; x = x_0(S0); radius 5: 408 seeds; chains 681 (span tested 126: 126 in span, 0 not within K=6); rounds 2; 1.0s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (11, 11), 3: (32, 32), 4: (92, 92), 5: (268, 268)}
+K4-type: Markov + 3 with double arrows 0=>3=>1; x = x_1(S0); radius 5: 408 seeds; chains 681 (span tested 126: 126 in span, 0 not within K=6); rounds 2; 0.9s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (11, 11), 3: (32, 32), 4: (92, 92), 5: (268, 268)}
+K4-type: Markov + 3 with double arrows 0=>3=>1; x = x_2(S0); radius 5: 408 seeds; chains 681 (span tested 121: 121 in span, 0 not within K=6); rounds 2; 0.4s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (11, 11), 3: (32, 32), 4: (92, 92), 5: (268, 268)}
+K4-type: Markov + 3 with double arrows 0=>3=>1; x = x_3(S0); radius 5: 408 seeds; chains 681 (span tested 121: 121 in span, 0 not within K=6); rounds 2; 1.0s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (4, 4), 2: (11, 11), 3: (32, 32), 4: (92, 92), 5: (268, 268)}
+rank 5: Markov + path 0->3->4; x = x_0(S0); radius 5: 408 seeds; chains 1009 (span tested 180: 180 in span, 0 not within K=6); rounds 2; 0.8s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (5, 5), 2: (15, 15), 3: (38, 38), 4: (95, 95), 5: (254, 254)}
+rank 5: Markov + path 0->3->4; x = x_1(S0); radius 5: 408 seeds; chains 1009 (span tested 158: 158 in span, 0 not within K=6); rounds 2; 0.6s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (5, 5), 2: (15, 15), 3: (38, 38), 4: (95, 95), 5: (254, 254)}
+rank 5: Markov + path 0->3->4; x = x_2(S0); radius 5: 408 seeds; chains 1009 (span tested 158: 158 in span, 0 not within K=6); rounds 2; 0.6s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (5, 5), 2: (15, 15), 3: (38, 38), 4: (95, 95), 5: (254, 254)}
+rank 5: Markov + path 0->3->4; x = x_3(S0); radius 5: 408 seeds; chains 1009 (span tested 141: 141 in span, 0 not within K=6); rounds 2; 0.2s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (5, 5), 2: (15, 15), 3: (38, 38), 4: (95, 95), 5: (254, 254)}
+rank 5: Markov + path 0->3->4; x = x_4(S0); radius 5: 408 seeds; chains 1009 (span tested 106: 106 in span, 0 not within K=6); rounds 2; 0.1s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (5, 5), 2: (15, 15), 3: (38, 38), 4: (95, 95), 5: (254, 254)}
+rank 5: Markov D=2 + 3 (D=3) + 4 (D=1); x = x_0(S0); radius 5: 571 seeds; chains 1355 (span tested 240: 240 in span, 0 not within K=6); rounds 2; 2.0s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (5, 5), 2: (15, 15), 3: (42, 42), 4: (123, 123), 5: (385, 385)}
+rank 5: Markov D=2 + 3 (D=3) + 4 (D=1); x = x_1(S0); radius 5: 571 seeds; chains 1355 (span tested 181: 181 in span, 0 not within K=6); rounds 2; 0.7s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (5, 5), 2: (15, 15), 3: (42, 42), 4: (123, 123), 5: (385, 385)}
+rank 5: Markov D=2 + 3 (D=3) + 4 (D=1); x = x_2(S0); radius 5: 571 seeds; chains 1355 (span tested 189: 189 in span, 0 not within K=6); rounds 2; 0.7s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (5, 5), 2: (15, 15), 3: (42, 42), 4: (123, 123), 5: (385, 385)}
+rank 5: Markov D=2 + 3 (D=3) + 4 (D=1); x = x_3(S0); radius 5: 571 seeds; chains 1355 (span tested 201: 201 in span, 0 not within K=6); rounds 2; 2.7s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (5, 5), 2: (15, 15), 3: (42, 42), 4: (123, 123), 5: (385, 385)}
+rank 5: Markov D=2 + 3 (D=3) + 4 (D=1); x = x_4(S0); radius 5: 571 seeds; chains 1355 (span tested 149: 149 in span, 0 not within K=6); rounds 2; 0.2s
+   by distance from S0 (seeds, derived): {0: (1, 1), 1: (5, 5), 2: (15, 15), 3: (42, 42), 4: (123, 123), 5: (385, 385)}

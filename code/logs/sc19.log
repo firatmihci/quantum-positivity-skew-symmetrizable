@@ -1,0 +1,49 @@
+base seed S0 = T [0, 1, 3, 0, 1] ; x = x_1(S0)
+Markov + 0->3, 1->3 x = x_1(S0); T reached by (1, 0, 3, 1, 0); representative word (1, 0, 3, 1, 0); distance to star(x) 5; derived: True
+(1, 0, 3, 1, 0): move from (1, 3, 0) labels (1, 3)
+   (1, 3, 0): move from (1,) labels (0, 3)
+      (1,): base chain from () labels (0, 1)
+      (1, 0): base chain from () labels (0, 1)
+      (1, 3): base chain from () labels (1, 3)
+   (1, 3, 0, 1): move from (1, 3) labels (0, 1)
+      (3, 1): base chain from () labels (1, 3)
+   (1, 0, 3): move from (1,) labels (0, 3)
+   move at (1, 3, 0) labels (1,3): NN by full Laurent polynomial (8 monomials): True
+   move at (1,) labels (0,3): NN by full Laurent polynomial (2 monomials): True
+   move at (1, 3) labels (0,1): NN by full Laurent polynomial (3 monomials): True
+   move at (1,) labels (0,3): NN by full Laurent polynomial (2 monomials): True
+   all moves verified: True
+base seed S0 = T [0, 3, 1, 0, 3] ; x = x_3(S0)
+K4-type: Markov + 3 with double arrows 0=>3=>1 x = x_3(S0); T reached by (3, 0, 1, 3, 0); representative word (3, 0, 1, 3, 0); distance to star(x) 5; derived: False
+base seed S0 = T [2, 0, 3, 0, 2] ; x = x_2(S0)
+Markov D=2 + vertex D=3, 0->3 x = x_2(S0); T reached by (2, 0, 3, 0, 2); representative word (2, 0, 3, 0, 2); distance to star(x) 5; derived: False
+base seed S0 = T [0, 3, 1, 0, 3] ; x = x_3(S0)
+Markov D=2 + vertex D=3, 0->3->1 x = x_3(S0); T reached by (3, 0, 1, 3, 0); representative word (3, 0, 1, 3, 0); distance to star(x) 5; derived: False
+base seed S0 = T [3, 0, 1, 0, 3] ; x = x_3(S0)
+cyclic D=(2,3,6) + 3 (D_3=1), 3->0 x = x_3(S0); T reached by (3, 0, 1, 0, 3); representative word (3, 0, 1, 0, 3); distance to star(x) 5; derived: False
+base seed S0 = T [0, 2, 1, 2, 0] ; x = x_0(S0)
+cycle D=(2,3,1) + 3, D=(2,3,1,1), 3->2 x = x_0(S0); T reached by (0, 2, 1, 2, 0); representative word (0, 2, 1, 2, 0); distance to star(x) 5; derived: True
+(0, 2, 1, 2, 0): move from (0, 1, 2, 1, 2) labels (0, 1)
+   (0, 1, 2, 1, 2): move from (0,) labels (1, 2)
+      (0,): base chain from () labels (0, 1)
+      (0, 1): base chain from () labels (0, 1)
+      (0, 2): base chain from () labels (0, 2)
+   (0, 1, 2, 1, 2, 0): move from (0, 1, 2, 1) labels (0, 2)
+      (0, 1, 2, 1): move from (0,) labels (1, 2)
+      (0, 1, 2, 1, 0): move from (0, 1, 2) labels (0, 1)
+         (0, 1, 2): base chain from (1,) labels (0, 2)
+         (0, 1, 2, 0): base chain from (1,) labels (0, 2)
+   (0, 2, 1, 2): move from (0,) labels (1, 2)
+   move at (0, 1, 2, 1, 2) labels (0,1): NN by full Laurent polynomial (10 monomials): True
+   move at (0,) labels (1,2): NN by full Laurent polynomial (2 monomials): True
+   move at (0, 1, 2, 1) labels (0,2): NN by full Laurent polynomial (7 monomials): True
+   move at (0,) labels (1,2): NN by full Laurent polynomial (2 monomials): True
+   move at (0, 1, 2) labels (0,1): NN by full Laurent polynomial (4 monomials): True
+   move at (0,) labels (1,2): NN by full Laurent polynomial (2 monomials): True
+   all moves verified: True
+base seed S0 = T [0, 1, 2, 1, 0] ; x = x_0(S0)
+oriented 4-cycle with all double arrows x = x_0(S0); T reached by (0, 1, 2, 1, 0); representative word (0, 1, 2, 1, 0); distance to star(x) 5; derived: False
+base seed S0 = T [0, 3, 4, 3, 0] ; x = x_0(S0)
+rank 5: Markov + path 0->3->4 x = x_0(S0); T reached by (0, 3, 4, 3, 0); representative word (4, 0, 3); distance to star(x) 2; derived: True
+(4, 0, 3): base chain from (4,) labels (0, 3)
+   all moves verified: True

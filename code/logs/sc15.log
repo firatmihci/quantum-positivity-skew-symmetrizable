@@ -1,0 +1,24 @@
+Markov + 0->3, 1->3; S0->T [1, 0, 3, 1, 0]; x has 131 monomials in T; x in a closer seed: False; geodesic words (T->S0): 1
+    [0, 1, 3, 0, 1] (a,b,l)=(1, 0, 2): NN, SC_a, SC_b = (False, False, False); |supp_W x| = 10; some bad monomials [(-2, -1, 16, -1)]
+    => BLOCKED: True   (0.0s)
+K4-type: Markov + 3 with double arrows 0=>3=>1; S0->T [3, 0, 1, 3, 0]; x has 497 monomials in T; x in a closer seed: False; geodesic words (T->S0): 1
+    [0, 3, 1, 0, 3] (a,b,l)=(3, 0, 2): NN, SC_a, SC_b = (False, False, False); |supp_W x| = 16; some bad monomials [(-2, -2, 72, -1)]
+    => BLOCKED: True   (0.0s)
+Markov D=2 + vertex D=3, 0->3; S0->T [2, 0, 3, 0, 2]; x has 329 monomials in T; x in a closer seed: False; geodesic words (T->S0): 1
+    [2, 0, 3, 0, 2] (a,b,l)=(0, 2, 2): NN, SC_a, SC_b = (False, False, False); |supp_W x| = 14; some bad monomials [(-2, 26, -1, -4)]
+    => BLOCKED: True   (0.0s)
+Markov D=2 + vertex D=3, 0->3->1; S0->T [3, 0, 1, 3, 0]; x has 3391 monomials in T; x in a closer seed: False; geodesic words (T->S0): 1
+    [0, 3, 1, 0, 3] (a,b,l)=(3, 0, 2): NN, SC_a, SC_b = (False, False, False); |supp_W x| = 29; some bad monomials [(-3, -3, 156, -1)]
+    => BLOCKED: True   (0.7s)
+cyclic D=(2,3,6) + 3 (D_3=1), 3->0; S0->T [3, 0, 1, 0, 3]; x has 64 monomials in T; x in a closer seed: False; geodesic words (T->S0): 1
+    [3, 0, 1, 0, 3] (a,b,l)=(0, 3, 2): NN, SC_a, SC_b = (False, False, False); |supp_W x| = 7; some bad monomials [(-1, -2, 10, -1)]
+    => BLOCKED: True   (0.0s)
+cycle D=(2,3,1) + 3, D=(2,3,1,1), 3->2; S0->T [0, 2, 1, 2, 0]; x has 27 monomials in T; x in a closer seed: False; geodesic words (T->S0): 1
+    [0, 2, 1, 2, 0] (a,b,l)=(2, 0, 2): NN, SC_a, SC_b = (False, False, False); |supp_W x| = 7; some bad monomials [(-1, 0, -2, 4)]
+    => BLOCKED: True   (0.0s)
+oriented 4-cycle with all double arrows; S0->T [0, 1, 2, 1, 0]; x has 91 monomials in T; x in a closer seed: False; geodesic words (T->S0): 1
+    [0, 1, 2, 1, 0] (a,b,l)=(1, 0, 2): NN, SC_a, SC_b = (False, False, False); |supp_W x| = 10; some bad monomials [(-1, -2, -4, 30)]
+    => BLOCKED: True   (0.0s)
+rank 5: Markov D=2 + 3 (D=3) + 4 (D=1); S0->T [0, 3, 4, 3, 0]; x has 187 monomials in T; x in a closer seed: False; geodesic words (T->S0): 1
+    [0, 3, 4, 3, 0] (a,b,l)=(3, 0, 2): NN, SC_a, SC_b = (False, False, False); |supp_W x| = 19; some bad monomials [(-1, 2, 40, -1, -6), (-1, 2, 46, -2, -6)]
+    => BLOCKED: True   (0.0s)
