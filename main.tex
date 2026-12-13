@@ -1,0 +1,442 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=28mm,top=26mm,bottom=27mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{microtype}
+\usepackage[unicode,colorlinks=true,linkcolor=black,citecolor=blue,urlcolor=blue]{hyperref}
+\hypersetup{pdftitle={Partial results on positivity of quantum cluster monomials for skew-symmetrizable exchange matrices},pdfauthor={Fırat Mıhcı},pdfsubject={Quantum cluster algebras}}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{2pt}
+\setlength{\parindent}{1.25em}
+\raggedbottom
+\newcommand{\N}{\mathbb N}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\R}{\mathbb R}
+\newcommand{\tB}{\widetilde B}
+\newcommand{\cT}{\mathcal T}
+\newcommand{\cF}{\mathcal F}
+\newcommand{\NN}{\mathrm{NN}}
+\newcommand{\SC}{\mathrm{SC}}
+\newcommand{\Der}{\mathrm{Der}}
+\newcommand{\supp}{\mathrm{supp}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\title{\vspace{-1.4cm}\bfseries Partial results on positivity of quantum cluster\\monomials for skew-symmetrizable exchange matrices}
+\author{F{\i}rat M{\i}hc{\i}\\[3pt]\small Independent Researcher}
+\date{13 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For a quantum cluster algebra in the sense of Berenstein and Zelevinsky with a skew-symmetrizable exchange matrix, it is expected that every quantum cluster monomial has coefficients in $\N[q^{\pm1/2}]$ in every seed. The skew-symmetric case is a theorem of Davison; the general case is open, and it remains open after this paper. Using refereed inputs only, we prove positivity in rank two with arbitrary compatible frozen rows, in rank three for mutation-cyclic exchange matrices, and in every rank at tree distance at most four from a seed that contains the cluster variable. The tools are a reduction of frozen rows to the coefficient-free case, Tang's rank-three induction recast as a derivation calculus on rank-two chains, a span lemma for such chains and a vertex lemma for Newton polytopes. We show that the natural geodesic form of the induction fails, with explicit counterexamples in ranks four and five, and we give an exact criterion for the sign of the first quantum scattering correction between walls of incomparable widths. Exact computations locate the remaining obstruction in imaginary components of cluster variables along wild rank-two chains with incomparable widths.
+\par\smallskip\noindent\textit{AI disclosure.} F{\i}rat M{\i}hc{\i} directed the project. OpenAI Codex obtained the folding and prime-power results recorded in the accompanying notes (\texttt{folding.md}, \texttt{prime.md}). Anthropic Claude developed the remaining arguments and computations, checked the cited sources and drafted the manuscript.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+
+\subsection{The problem and its status}
+Let $(\tB,\Lambda)$ be an integral compatible pair \cite{bz} with skew-symmetrizable principal part $B$, and consider the quantum cluster pattern it generates, with invertible frozen variables. The question, listed as problem 459 in the December 5 edition of ProofAtlas \cite{pa}, asks whether every quantum cluster monomial has a Laurent expansion with coefficients in $\N[q^{\pm1/2}]$ in every seed. If the exchange matrix is skew-symmetric, the answer is yes by Davison's theorem \cite{dav}; Davison and Mandel extended positivity to the quantum theta basis \cite{dm}. We therefore read the problem as the skew-symmetrizable statement, which is open.
+
+What is known in the skew-symmetrizable case, to our knowledge, is the following. In rank two, Rupel proved positivity of quantum cluster variables in the coefficient-free setting \cite{rup19}, and cluster monomials of rank-two quantum cluster algebras are stated to be positive in \cite[\S1.2]{llrz16}. Classical (commutative) positivity holds in general by Gross, Hacking, Keel and Kontsevich \cite{ghkk}. For quantum seeds of Lie-theoretic origin, Kashiwara, Kim, Oh and Park prove positivity of classes of simple modules in specific seeds \cite{kkop}, and they describe quantum Laurent positivity outside the skew-symmetric case as widely open. A series of recent preprints by Tang claims positivity for mutation-acyclic patterns \cite{tang-acyc} and in rank three \cite{tang-r3}; these preprints are not refereed. A further preprint of Tang on finite quantum theta functions for skew-symmetrizable seeds proves positivity of highest coefficients only and says explicitly that individual quantum Laurent coefficients may have mixed signs \cite{tang-theta}. There is a genuine obstruction to the most direct approach: quantum scattering diagrams of skew-symmetrizable seeds can have nonpositive coefficients \cite[Theorem~5.10]{nak22}, and quantum theta functions need not be positive \cite[Proposition~2.9]{cfmm}. In rank two of type $(2,3)$ the quantum greedy element $X[3,4]$ has the coefficient $v^2-1+v^{-2}$ \cite{llrz14}. So a proof for cluster monomials must use something specific to cluster monomials.
+
+A search of arXiv, Hexagon, Zenodo, GitHub and the ProofAtlas record, repeated three times on 13 December 2026, found no claim of the full skew-symmetrizable statement; the record lists the problem as open. Details and limits of the search are in the accompanying notes.
+
+\subsection{Results}
+We use $v=q^{1/2}$ and call an element positive in a seed if its coefficients there lie in $\N[v^{\pm1}]$. The following results depend only on refereed work: Berenstein and Zelevinsky \cite{bz}, Rupel \cite{rup19} and, for the span lemma, Cao and Li \cite{cl}.
+\begin{enumerate}
+\item Frozen rows can be removed when the principal part is invertible (Lemma~\ref{lem:B}). With Rupel's theorem this gives positivity of all cluster variables of every rank-two quantum pattern with arbitrary integral compatible frozen rows (Corollary~\ref{cor:B}).
+\item A derivation calculus on rank-two chains (Theorem~\ref{thm:der}), built on two lemmas from Tang's rank-three preprint whose proofs we reproduce. Consequences: every quantum cluster variable is positive in every seed at tree distance at most four from a seed containing it, in any rank (Corollary~\ref{cor:four}); and every quantum cluster monomial of a rank-three mutation-cyclic pattern is positive in every seed, with any compatible frozen part (Theorem~\ref{thm:R3}). The mathematics of Theorem~\ref{thm:R3} is Tang's, combined with Rupel's; what is new is that the unrefereed input is removed.
+\item A span lemma for rank-two chains (Lemma~\ref{lem:F}) and a vertex lemma (Lemma~\ref{lem:V}): vertices of Newton polytopes of quantum cluster variables have coefficient $1$. Together they give a stronger calculus (Theorem~\ref{thm:Fprime}).
+\item The geodesic form of Tang's induction fails: we give eight explicit pairs (cluster variable, seed) in ranks four and five, three of them skew-symmetric, at which it cannot be applied (Theorem~\ref{thm:SCfalse}).
+\item An exact criterion, membership in a numerical semigroup, for the positivity of the first scattering correction between two walls of incomparable widths (Proposition~\ref{prop:semigroup}).
+\item Row gcds of exchange matrices are mutation invariants, so the divisibility hypothesis of the folding argument in the notes is a property of the mutation class (Lemma~\ref{lem:G}).
+\end{enumerate}
+Section~\ref{sec:comp} lists the exact computations, and Section~\ref{sec:obstruction} describes the obstruction we could not overcome. Section~\ref{sec:conditional} records, clearly separated, further results of the project that depend on unrefereed preprints or that we did not re-verify for this paper.
+
+\subsection{What is not proved}
+We do not prove the full statement in any rank $\ge4$, nor in rank three for mutation-acyclic exchange matrices without unrefereed input. We do not know whether the calculus of Theorem~\ref{thm:Fprime} reaches every seed. Section~\ref{sec:obstruction} shows exactly where the method stops in our examples.
+
+\section{Setting and notation}\label{sec:setting}
+Fix $1\le n\le m$. A compatible pair consists of $\tB\in\mathrm{Mat}_{m\times n}(\Z)$, whose top $n\times n$ block $B$ is the principal part, and a skew-symmetric $\Lambda\in\mathrm{Mat}_{m\times m}(\Z)$ with $\tB^T\Lambda=(D\ \ 0)$, where $D=\mathrm{diag}(d_1,\dots,d_n)$ and $d_i>0$. Then $DB$ is skew-symmetric \cite{bz}. Coordinates $1,\dots,n$ are mutable and $n+1,\dots,m$ frozen; in examples we label mutable directions $0,\dots,n-1$. Write $\Lambda(a,b)=a^T\Lambda b$ and $\tilde b^k$ for the $k$-th column of $\tB$. Compatibility says $\Lambda(\tilde b^k,y)=d_ky_k$ for all $y\in\Z^m$.
+
+The based quantum torus $\cT$ is the free $\Z[v^{\pm1}]$-module with basis $M(a)$, $a\in\Z^m$, and product $M(a)M(b)=v^{\Lambda(a,b)}M(a+b)$. It is an Ore domain with skew field of fractions $\cF$, and $\overline{v^rM(a)}=v^{-r}M(a)$ defines an anti-involution (the bar involution). For a mutable $k$, the mutation $\mu_k$ replaces $\tB$ by $\tB'$ with $b'_{ij}=-b_{ij}$ if $i=k$ or $j=k$ and $b'_{ij}=b_{ij}+\mathrm{sgn}(b_{ik})[b_{ik}b_{kj}]_+$ otherwise, replaces $\Lambda$ by $E^T\Lambda E$, where $E$ is the identity matrix except for its column $k$, which is $-e_k+[-\tilde b^k]_+$, and defines new generators by $M'(e_i)=M(e_i)$ for $i\neq k$ and
+\begin{equation}\label{eq:exchange}
+M'(e_k)=M\big(-e_k+[\tilde b^k]_+\big)+M\big(-e_k+[-\tilde b^k]_+\big).
+\end{equation}
+By \cite{bz} the result is again a compatible pair with the same $D$, and $M'$ is a based quantum torus inside $\cF$. Iterating along the $n$-regular tree $\mathbb T_n$ gives seeds $t\mapsto(\tB_t,\Lambda_t,M_t)$ with tori $\cT_t\subset\cF$ and cluster variables $X_{i;t}=M_t(e_i)$, $i\le n$. Frozen variables are common to all seeds. The bar involution of $\cT_t$ does not depend on $t$, and all based monomials $M_t(a)$ are bar-invariant \cite{bz}. By the quantum Laurent phenomenon \cite[Corollary~5.2]{bz} every cluster variable of every seed lies in every $\cT_t$. A quantum cluster monomial of $s$ is an $M_s(a)$ with $a_1,\dots,a_n\ge0$. Since $M_t(g)M_t(h)=v^{\Lambda_t(g,h)}M_t(g+h)$, products of positive elements are positive, so positivity of cluster variables implies positivity of cluster monomials.
+
+For $F\in\cT_t$ write $[F]_t(h)$ for the coefficient of $M_t(h)$, $\supp_t F$ for the support, and, for a mutable $k$ and $I\subseteq\Z$, $[F]_{t,k\in I}$ for the sum of the terms with $h_k\in I$. For a vertex $W$ and a mutable $k$, $W[k]$ is the neighbour of $W$ in direction $k$. For mutable $a\neq b$ let $P_{ab}(W)$ be the set of vertices reached from $W$ by words in $a,b$; we call it the rank-two chain through $W$. Define
+\[
+\NN_W(F;a,b):\quad\text{no } h\in\supp_W F \text{ has } h_a<0 \text{ and } h_b<0 .
+\]
+
+\begin{lemma}[freezing]\label{lem:freeze}
+For a set $I$ of mutable labels, the columns of $\tB$ indexed by $I$, with all rows, together with $\Lambda$, form a compatible pair in which the labels outside $I$ are frozen. Mutations at labels in $I$ commute with this restriction. Hence along words in $I$ the cluster variables in directions in $I$ agree in both patterns, and the variables in directions outside $I$ are frozen.
+\end{lemma}
+\begin{proof}
+The rows of $\tB^T\Lambda$ indexed by $k\in I$ are $d_ke_k^T$. The mutation rule for columns in $I$ only uses entries in columns in $I$, and $E$ and \eqref{eq:exchange} only use column $k$.
+\end{proof}
+
+\begin{lemma}[specialization]\label{lem:spec}
+Let $\pi_t:\cT_t\to\Z[x_1^{\pm1},\dots,x_n^{\pm1}]$ be the ring homomorphism with $v\mapsto1$ and $M_t(a)\mapsto x_1^{a_1}\cdots x_n^{a_n}$. Then $\pi_t(X_{i;s})$ is the classical coefficient-free cluster variable at $(i,s)$ of the pattern of $B$, expanded in the cluster of $t$. If $F$ is positive in $t$, the support of $\pi_t(F)$ is the projection of $\supp_t F$ to the first $n$ coordinates.
+\end{lemma}
+\begin{proof}
+Induct along the path from $t$ to $s$. By \eqref{eq:exchange}, $X_{k;s}X_{k;s[k]}$ equals $v^{\alpha}M_s([\tilde b^k_s]_+)+v^{\beta}M_s([-\tilde b^k_s]_+)$, and each $M_s(c)$ is a power of $v$ times an ordered product of variables of $s$. Applying $\pi_t$ gives the classical coefficient-free exchange relation for $B_s$, and $\pi_t(X_{k;s})\ne0$ in a domain determines $\pi_t(X_{k;s[k]})$. If $F$ is positive, every coefficient $c$ has $c(1)>0$, so no cancellation occurs.
+\end{proof}
+
+\section{Rank two with frozen rows from refereed work}\label{sec:rank2}
+
+\begin{lemma}\label{lem:B}
+Let $(\tB,\Lambda)$ be an integral compatible pair whose principal part $B$ is invertible, and let $N\ge1$ be such that $\Lambda^\circ=N(B^T)^{-1}D$ is integral. Then $(B,\Lambda^\circ)$ is a coefficient-free compatible pair with symmetrizer $ND$; let $q_\circ=q^{1/N}$ be its quantum parameter. Index both patterns by the same tree. If every cluster variable of a seed $s$ of the coefficient-free pattern has coefficients in $\N[q_\circ^{\pm1/2}]$ in the seed $t$, then every cluster variable of $s$ in the pattern of $(\tB,\Lambda)$ is positive in $t$.
+\end{lemma}
+\begin{proof}
+(a) From $B^TD=-DB$ we get $DB^{-1}=-(B^T)^{-1}D$, so $\Lambda_0:=(B^T)^{-1}D$ is skew-symmetric and $B^T\Lambda^\circ=ND$. Mutation preserves invertibility, and at every seed the coefficient-free form is $N\Lambda_{0,t}$ with $\Lambda_{0,t}=(B_t^T)^{-1}D$, since $B_t^T\Lambda^\circ_t=ND$. In the coefficient-free torus, $M^\circ_t(a)M^\circ_t(b)=q^{\Lambda_{0,t}(a,b)/2}M^\circ_t(a+b)$.
+
+(b) \emph{An enlarged torus.} Write vectors of $\Q^m$ as (mutable; frozen) and let $\mu=|\det B|$; then $\det B_t=\pm\mu$ for all $t$. Put $\widehat L=\Z^n\oplus\frac1\mu\Z^{m-n}$ and let $\Bbbk=\Q(q^{1/(2K)})$ with $K$ a multiple of $N$ and $\mu^2$. Let $\widehat\cT_{t_0}$ be the based quantum torus over $\Bbbk$ on $\widehat L$ with form $\Lambda_{t_0}$, and $\widehat\cF$ its skew field. It contains the skew field $\cF_\Bbbk$ of $\cT_{t_0}\otimes\Bbbk$, hence $\cF$ and every $\cT_t$, and the based monomials of each $\cT_t$ stay linearly independent over $\Bbbk$ (clear a common left denominator and compare coefficients in a basis of $\Bbbk$ over $\Q(v)$). For frozen $f\in\frac1\mu\Z^{m-n}$ put $Y_f=M_{t_0}(f)\in\widehat\cF$. Conjugation by $Y_f$ multiplies $M_{t_0}(h)$ by $q^{\Lambda_{t_0}(f,h)}$, while $Y_f^\mu=M_{t_0}(\mu f)$ is a frozen monomial of the pattern; the frozen block of $\Lambda_t$ does not depend on $t$, because $E$ fixes frozen coordinates. Conjugation by $Y_f^\mu$ multiplies $X_{i;t}$ by $q^{\mu\Lambda_t(f,e_i)}$. Comparing the two actions on the expansion of $X_{i;t}$ in $\cT_{t_0}$ shows $\Lambda_{t_0}(f,h)=\Lambda_t(f,e_i)$ for every $h$ in its support, hence
+\[
+Y_fX_{i;t}Y_f^{-1}=q^{\Lambda_t(f,e_i)}X_{i;t}\qquad\text{for all } t \text{ and } i.
+\]
+So for every $t$ the elements $M_t(h_1+f):=q^{-\Lambda_t(h_1,f)/2}M_t(h_1)Y_f$ ($h_1\in\Z^m$) satisfy the relations of the based quantum torus on $\widehat L$ with form $\Lambda_t$, and they are bar-invariant if the bar involution of $\widehat\cT_{t_0}$ is extended to $\widehat\cF$. They are linearly independent over $\Bbbk$: the elements $Y_f$, $f$ running over representatives of $\widehat L/\Z^m$, are left independent over $\cF_\Bbbk$, because after clearing a common left denominator a relation becomes a relation in $\widehat\cT_{t_0}$ between elements of different degrees for the grading by $\widehat L/\Z^m$. Call the resulting torus $\widehat\cT_t$.
+
+(c) \emph{The comparison map at one seed.} Put $F_t=R_tB_t^{-1}$, where $R_t$ is the frozen block of $\tB_t$, and $\psi_t(y)=(y;F_ty)\in\widehat L$. Then $\psi_t(b^k_t)=\tilde b^k_t$, and from $e_j=\sum_k b^k_t(B_t^{-1})_{kj}$ and $\Lambda_t(\tilde b^k,\tilde b^l)=d_kb_{kl}$,
+\[
+\Lambda_t(\psi_te_i,\psi_te_j)=\big((B_t^{-1})^TDB_tB_t^{-1}\big)_{ij}=\Lambda_{0,t}(e_i,e_j).
+\]
+Hence $\Psi_t:M^\circ_t(y)\mapsto M_t(\psi_ty)$ is an injective algebra homomorphism of the coefficient-free torus of $t$ (over $\Bbbk$) into $\widehat\cT_t$, commuting with the bar involution. It extends to the skew field of the coefficient-free pattern.
+
+(d) \emph{Propagation along an edge} $t\overset{k}{-}t'$. Let $a=-e_k+[-b^k_t]_+$. Then $X^\circ_{k;t'}=M^\circ_t(a)+M^\circ_t(a+b^k_t)=M^\circ_t(a)\big(1+q^{-d_k/2}M^\circ_t(b^k_t)\big)$, because $\Lambda_{0,t}(a,b^k_t)=d_k$. Likewise, with $\tilde a=-e_k+[-\tilde b^k_t]_+$, $X_{k;t'}=M_t(\tilde a)\big(1+q^{-d_k/2}M_t(\tilde b^k_t)\big)$. The vector $z=\psi_ta-\tilde a$ has zero mutable part, so $\Psi_t(X^\circ_{k;t'})$ is a power of $q$ times $Y_zX_{k;t'}$, hence a power of $q$ times $M_{t'}(e_k+z)$. Both are bar-invariant, so $\Psi_t(X^\circ_{k;t'})=M_{t'}(e_k+z)$. For $i\ne k$, $\Psi_t(X^\circ_{i;t'})=M_t(e_i+F_te_i)=M_{t'}(e_i+F_te_i)$, since $\Lambda_{t'}=E^T\Lambda_tE$ and $E$ fixes $e_i$ and frozen vectors. Thus $\Psi_t$ agrees with $\Psi_{t'}$ on generators, provided $\psi_{t'}(y)=(y;F_{t'}y)$ with $F_{t'}e_i=F_te_i$ ($i\ne k$) and $F_{t'}e_k=F_ta-[-f^k]_+$, where $f^k=F_tb^k_t$ is the frozen part of $\tilde b^k_t$. That is, $F_{t'}=F_tE_0-[-f^k]_+e_k^T$, where $E_0$ is the principal block of $E$. It remains to check $F_{t'}B_{t'}=R_{t'}$. In matrix form, $\mu_k\tB=E\tB F_+$, where $F_+$ is the $n\times n$ identity except for its row $k$, equal to $-1$ at $k$ and $[b_{kj}]_+$ at $j\ne k$; this is checked entry by entry against the mutation rule. So $B_{t'}=E_0B_tF_+$ and $R_{t'}=(R_t+[-f^k]_+e_k^TB_t)F_+$. Using $E_0^2=I$ and $e_k^TE_0=-e_k^T$,
+\[
+F_{t'}B_{t'}=F_tB_tF_++[-f^k]_+e_k^TB_tF_+=R_{t'}.
+\]
+
+(e) \emph{Conclusion.} By (d) there is one injective homomorphism $\Psi$ with $\Psi(X^\circ_{i;s})=M_s(e_i+F_se_i)$ for all $i$ and $s$. Hence $X_{i;s}=q^{r}\,\Psi(X^\circ_{i;s})\,Y_{-F_se_i}$ for some $r\in\frac1{2K}\Z$. If $X^\circ_{i;s}=\sum_hc_hM^\circ_t(h)$ with $c_h\in\N[q_\circ^{\pm1/2}]$, then $X_{i;s}=\sum_hc_hq^{r_h}M_t(\psi_th-F_se_i)$ with distinct exponents. By linear independence in $\widehat\cT_t$ this is the expansion of $X_{i;s}\in\cT_t$, so its coefficients lie in $\Z[q^{\pm1/2}]\cap\N[q^{\pm1/(2K)}]=\N[q^{\pm1/2}]$.
+\end{proof}
+
+\begin{corollary}\label{cor:B}
+Every cluster variable of every rank-two quantum cluster pattern with integral compatible frozen rows is positive in every seed. Every based monomial of a seed with nonnegative mutable exponents is positive in every seed of the pattern.
+\end{corollary}
+\begin{proof}
+If $b_{12}=0$ then $b_{21}=0$, the column $\tilde b^1$ is unchanged by mutation at $2$ and vice versa, and each cluster variable is a frozen binomial times $X_k^{-1}$, which is positive in the four seeds of the pattern. Otherwise $B$ is invertible and Lemma~\ref{lem:B} reduces to the coefficient-free pair. Relabel so that $b_{12}=b>0>-c=b_{21}$. Then $\Lambda^\circ_{12}=\lambda:=Nd_2/b=Nd_1/c$, and with $v_\circ=q_\circ^{\lambda/2}$ the torus relation is $X_1X_2=v_\circ^2X_2X_1$ and the exchange relation is $X_1X_1'=1+v_\circ^{c}X_2^{c}$. These are the relations $Z_{k-1}Z_{k+1}=P_k(v_\circ Z_k)$ with $P_k$ alternating between $1+u^c$ and $1+u^b$ studied by Rupel \cite[\S5]{rup19}. For $bc\ge4$, Theorem~5.3 and Corollary~5.4 of \cite{rup19} express every cluster variable in the initial cluster as a sum of terms (power of $v_\circ$)$\cdot$(normalized monomial) with coefficients $0$ or $1$ in the binomial case. Since $v_\circ$ is a positive power of $q_\circ^{1/2}$, this is positivity in the initial cluster. For the other clusters we use that the index shift by two is an automorphism of the relations and the shift by one exchanges $(b,c)$ with $(c,b)$, which Rupel's result also covers; this step is our inference and not a sentence of \cite{rup19}. For $bc\le3$ there are finitely many cluster variables. Up to relabelling, every seed of such a pattern is the initial seed of one of the patterns $(b,c)\in\{(1,1),(1,2),(2,1),(1,3),(3,1)\}$ with $\Lambda^\circ$ rescaled, which only rescales exponents of $v_\circ$. We computed all cluster variables of these five patterns exactly in the initial seed (Section~\ref{sec:comp}, item~(b)); all are positive. The second assertion follows because products of positive elements are positive.
+\end{proof}
+
+\section{A valuation lemma and the support condition}\label{sec:CD}
+The following two lemmas are Lemmas~3.1 and~3.2 of Tang's rank-three preprint \cite{tang-r3}. Since that preprint is not refereed, we give complete proofs; they follow Tang's, and the rank-two input is now Corollary~\ref{cor:B}.
+
+\begin{lemma}\label{lem:C}
+If $F\ne0$ is Laurent in $W$ and in $W[b]$, then for every mutable or frozen direction $a\ne b$ the least $a$-exponent of $F$ is the same in $W$ and in $W[b]$.
+\end{lemma}
+\begin{proof}
+Let $K$ be the skew field generated by the $X_j$, $j\notin\{a,b\}$, and $\sigma$ conjugation by $X_a$ on the skew field $K(X_b)$. Work in the skew Laurent series ring $K(X_b)((X_a;\sigma))$ with its $X_a$-adic valuation. By \eqref{eq:exchange}, $X_b'=Q\,X_b^{-1}$ where $Q$ is a sum of two based monomials with $X_a$-degrees $[\tilde b_{ab}]_+$ and $[-\tilde b_{ab}]_+$, one of which is $0$; if both are $0$ the two monomials are distinct since $\tilde b^b\ne0$. So $X_b'$ has valuation $0$ with initial coefficient $CX_b^{-1}$, $C\in K^\times$, and $(X_b')^r$ has initial coefficient $C_rX_b^{-r}$ with $C_r\in K^\times$. A nonzero $\sum_rk_r(X_b')^r$ with $k_r\in K$ has valuation $0$, since distinct powers of $X_b$ are left independent over $K$. Grouping the expansion of $F$ in $W[b]$ as $\sum_jf_j(X_b')X_a^j$ shows that its valuation is the least $a$-exponent in $W[b]$; in $W$ this is clear.
+\end{proof}
+
+\begin{lemma}[grading identity]\label{lem:grading}
+For mutable $k$ and $G\in\cT_W\cap\cT_{W[k]}$, $[G]_{W[k],k\in I}=[G]_{W,k\in -I}$ for every $I\subseteq\Z$.
+\end{lemma}
+\begin{proof}
+With $K_k$ the skew field generated by the $X_j$, $j\neq k$, both tori lie in the graded ring $K_k[X_k^{\pm1};\sigma_k]$ with $\deg X_k=1$. Since $X_k'=A_kX_k^{-1}$ with $A_k\in K_k^\times$, the based monomial $M_{W[k]}(h)$ has degree $-h_k$ and $M_W(h)$ has degree $h_k$. Both sides are the homogeneous components of $G$ of the degrees in $-I$.
+\end{proof}
+
+\begin{lemma}\label{lem:A}
+Let $a\ne b$ be mutable and let $F$ be Laurent in $W$, $W[a]$ and $W[b]$. The following are equivalent: $\SC_a$: every $h\in\supp_{W[a]}F$ with $h_a>0$ has $h_b\ge0$; $\NN_W(F;a,b)$; $\SC_b$: every $h\in\supp_{W[b]}F$ with $h_b>0$ has $h_a\ge0$. If moreover $F$ is positive in $W$, $W[a]$ and $W[b]$, the same equivalences hold for the supports of $\pi(F)$ of Lemma~\ref{lem:spec}.
+\end{lemma}
+\begin{proof}
+Let $P=[F]_{W[a],a>0}=[F]_{W,a<0}$ (Lemma~\ref{lem:grading}). If $P=0$ all conditions hold. Otherwise the least $b$-exponent of $P$ is the same in $W$ and $W[a]$ by Lemma~\ref{lem:C}. In $W[a]$ the monomials of $P$ are those of $F$ with $h_a>0$, so $\SC_a$ says that this exponent is $\ge0$; in $W$ they are those of $F$ with $h_a<0$, so $\NN_W$ says the same. Exchanging $a$ and $b$ gives the second equivalence. The last sentence follows from Lemma~\ref{lem:spec}.
+\end{proof}
+
+\begin{lemma}\label{lem:D}
+Let $a\ne b$ be mutable. If $F$ is positive in $W$, $W[a]$, $W[b]$ and $\NN_W(F;a,b)$ holds, then $F=P+R_0+R_1$, where $P$, $R_0$, $R_1$ are finite sums with coefficients in $\N[v^{\pm1}]$ of based monomials with nonnegative $a$- and $b$-exponents of $W[a]$, $W$, $W[b]$ respectively. Consequently $F$ is positive in every seed of $P_{ab}(W)$.
+\end{lemma}
+\begin{proof}
+Put $P=[F]_{W[a],a>0}=[F]_{W,a<0}$ and $R=F-P=[F]_{W,a\ge0}$. By Lemma~\ref{lem:A}, the monomials of $P$ in $W[a]$ have $h_a>0$ and $h_b\ge0$, and they are positive. Expanding the positive powers of $X_a'$ in $W$ shows that $P$ has only $h_b\ge0$ in $W$, so by Lemma~\ref{lem:grading} at $b$ it has only $h_b\le0$ in $W[b]$. Therefore $[R]_{W[b],b>0}=[F]_{W[b],b>0}$, which is positive, and $[R]_{W[b],b\le0}=[R]_{W,b\ge0}$, which is positive in $W[b]$ after expanding nonnegative powers of $X_b$ by the reverse exchange relation. So $R$ is positive in $W[b]$, and by Lemma~\ref{lem:C} (direction $a$, edge $b$) its $a$-exponents there are $\ge0$, as they are in $W$. Put $R_0=[R]_{W,b\ge0}$ and $R_1=[R]_{W[b],b>0}$. Corollary~\ref{cor:B}, applied to the rank-two pattern of Lemma~\ref{lem:freeze} with $I=\{a,b\}$, shows that the three pieces are positive in every seed of $P_{ab}(W)$.
+\end{proof}
+
+\section{The derivation calculus}\label{sec:der}
+Fix a quantum cluster pattern and a cluster variable $x$.
+
+\begin{definition}\label{def:der}
+$\Der(x)$ is the smallest set of tree vertices such that (base) every vertex $S$ whose cluster contains $x$, and every vertex of $P_{ab}(S)$ for every such $S$ and $a\ne b$, lies in $\Der(x)$; and (move) if $W,W[a],W[b]\in\Der(x)$ and $\NN_W(\pi(x);a,b)$ holds for the classical coefficient-free variable $\pi(x)$ of Lemma~\ref{lem:spec}, then $P_{ab}(W)\subseteq\Der(x)$.
+\end{definition}
+
+Since $W[a],W,W[b]$ are consecutive on the chain $P_{ab}(W)$, the move says that three consecutive derived seeds whose middle one satisfies $\NN$ derive the whole chain.
+
+\begin{theorem}\label{thm:der}
+The variable $x$ is positive in every seed of $\Der(x)$. A cluster monomial is positive in every seed that lies in $\Der$ of each of its factors.
+\end{theorem}
+\begin{proof}
+Induct along a derivation. Base: $x$ is a based monomial of $S$. For $T\in P_{ab}(S)$ use Lemma~\ref{lem:freeze} with $I=\{a,b\}$: if the direction of $x$ in $S$ is $a$ or $b$, $x$ is a cluster variable of the rank-two pattern and Corollary~\ref{cor:B} applies; otherwise $x$ is frozen there and lies in the cluster of $T$. Move: $x$ is positive in $W,W[a],W[b]$, so by Lemma~\ref{lem:spec} the classical condition $\NN_W(\pi(x);a,b)$ is equivalent to $\NN_W(x;a,b)$, and Lemma~\ref{lem:D} applies.
+\end{proof}
+
+\begin{remark}
+The base sets and $\NN$ are computed from the classical coefficient-free pattern, except for the identification of the vertices whose cluster contains $x$. By Berenstein and Zelevinsky \cite[Theorem~6.1]{bz} the quantum exchange graph equals the classical exchange graph of $\tB$, and by Cao and Li \cite[Proposition~6.1]{cl} (see also Nakanishi \cite[Theorems~5.11 and~5.16]{nak21}) the latter depends only on $B$. With these inputs a derivation found for one frozen part is valid for all.
+\end{remark}
+
+\begin{corollary}\label{cor:four}
+Let $x=X_{i_0;S_0}$ and let $T$ be joined to $S_0$ by a reduced word $w$ with first letter $i_0$. Write $w=pu$ with $u$ the maximal terminal subword using two labels. If $|p|\le2$, then $T\in\Der(x)$. In particular every quantum cluster variable is positive in every seed at tree distance at most $4$ from a seed containing it.
+\end{corollary}
+\begin{proof}
+Induct on $|w|$. If $w$ uses at most two labels, $T$ is in a base chain. Otherwise let $W$ be the end of $p$, $a,b$ the labels of $u$ and $c\notin\{a,b\}$ the last letter of $p$. The words $p$, $pa$, $pb$ reach $W$, $W[a]$, $W[b]$; $p$ uses at most two labels, so $W$ is base, and $pa$, $pb$ are shorter than $w$ with prefixes of length at most $|p|-1$, so they are derived by induction. If $p=(i_0)$, then $x=X_{i_0;W}^{-1}(M_++M_-)$ in $W$ with $M_\pm$ monomials in the other variables with nonnegative exponents, so $h_a,h_b\ge0$ since $c=i_0$. If $p=(i_0,j)$, substituting $X_{j;S_0[i_0]}=X_{j;W}^{-1}(\cdots)$ into the analogous expression shows $h_k\ge0$ for $k\notin\{i_0,j\}$; since $j=c\notin\{a,b\}$, one of $a,b$ lies outside $\{i_0,j\}$. In both cases $\NN_W$ holds, and the move applies. For the last claim take $S_0$ at minimal distance from $T$; then the first letter of the reduced word is $i_0$.
+\end{proof}
+
+\begin{remark}[where $\NN$ can first fail]\label{rem:first}
+For $p=(i_0,j,c)$ the same expansion shows that $x$ has negative exponents in $W$ only in the labels $i_0,j,c$. So $\NN_W$ can fail only if $\{a,b\}=\{i_0,j\}$, that is, for words $i_0\,j\,c\,(i_0\,j\cdots)$ of length at least $5$. All counterexamples of Section~\ref{sec:SC} have this shape.
+\end{remark}
+
+\begin{proposition}[Tang]\label{prop:E}
+Let $B$ be a $3\times3$ skew-symmetrizable matrix all of whose mutations are directed three-cycles. Let a reduced path of length at least $2$ run from $S_0$ to $S$ with first label $i_0$ and last two labels $c,a$, and let $b$ be the third label. Suppose $x=x_{i_0}(S_0)$ (classical, coefficient-free) has nonnegative coefficients in $S$. Then there is $\lambda>0$ with $h_a-\lambda h_b<0$ for every $h\in\supp_S x$. In particular $h_a>0$ implies $h_b>0$.
+\end{proposition}
+\begin{proof}
+This is \cite[Proposition~4.1]{tang-r3}; we checked the proof and record it. At a cyclic seed with labels $(k,i,j)$ and $B=\begin{pmatrix}0&d&-f\\-d'&0&e\\f'&-e'&0\end{pmatrix}$, all entries positive, skew-symmetrizability gives $def'=d'e'f$, so $w=(e/f,\,1,\,d'/f')\,w_i$ is a positive row vector with $wB=0$, and the two exchange monomials at $k$ have the same weight $\kappa=d'w_i=f'w_j$. Put $w'_k=\kappa-w_k=(d'-e/f)w_i$; this is positive because the mutated entry $e-d'f$ is negative (the mutated matrix is again a cyclic triangle), and $w'\mu_k(B)=0$. So a positive weight $w$ is transported along the path. Let $\xi=-e_{i_0}$ at $S_0$, transported by tropical mutation $\xi'_k=\max(p\,\xi_i,r\,\xi_j)-\xi_k$, where $p,r$ are the exponents in the exchange binomial, and put $\rho_u=\xi_u/w_u$. Then $\rho'_k=\rho_{\max}+\frac{w_k}{w'_k}(\rho_{\max}-\rho_k)$ with $\rho_{\max}$ the maximum away from $k$. After the first mutation, at $i_0$, the value $\rho_{i_0}$ is the unique positive maximum and the other two values are $0$; each later mutation, being at a label other than the current unique maximum, creates a new strict maximum, so all values stay $\ge0$. At $S$ therefore $\rho_a>\rho_c>\rho_b\ge0$. With $s=1/(w_a(\rho_a-\rho_c))$, $\tau=s\rho_c$ and $\lambda=sw_b(\rho_c-\rho_b)$, the weight $\omega=-\tau w+s\xi$ also obeys tropical mutation, since the two $w$-weights in each exchange agree; at $S$ it is $(\omega_a,\omega_c,\omega_b)=(1,0,-\lambda)$, and at $S_0$, $\omega_{i_0}=-\tau w_{i_0}-s<0$. Evaluate the variables of $S$ at $x_u=R^{\omega_u}$ for a large real $R$ and run the path backwards. The exchange binomials have positive coefficients, so growth exponents obey the max-plus rule, which is involutive and hence reproduces $\omega$ at every vertex. So $x$ grows like $R^{\omega_{i_0}}$. Since $x$ has nonnegative coefficients in $S$, its growth exponent is $\max_{h\in\supp_Sx}(h_a-\lambda h_b)$.
+\end{proof}
+
+\begin{theorem}\label{thm:R3}
+Let $B$ be a $3\times3$ skew-symmetrizable matrix all of whose mutations are directed three-cycles. Then for every integral compatible frozen part, every quantum cluster monomial is positive in every seed.
+\end{theorem}
+\begin{proof}
+Fix $x$ and $T$ and choose $S_0\ni x$ and a reduced word from $S_0$ to $T$ whose first letter is the direction $i_0$ of $x$ (otherwise move $S_0$ one step). We show $T\in\Der(x)$ by induction on the length $N$ of the word. Words with at most two labels are base. Otherwise let $W$ be the vertex before the maximal terminal two-label segment, with labels $a$ (first) and $b$, and let $c$ be the letter before it. The words reaching $W$, $W[a]$, $W[b]$ have length less than $N$ and start with $i_0$, so these vertices are derived, and $x$ is positive there by Theorem~\ref{thm:der}. By Lemma~\ref{lem:spec}, $\pi(x)$ has nonnegative coefficients in $W[a]$. Proposition~\ref{prop:E}, applied to the path ending at $S=W[a]$ with last labels $c,a$, gives $\SC_a$ classically, hence $\NN_W$ by Lemma~\ref{lem:A}. The move puts $P_{ab}(W)\ni T$ into $\Der(x)$.
+\end{proof}
+
+\begin{corollary}\label{cor:triple}
+In any rank, let $t,s$ be joined by a path whose labels lie in a set $I$ of three mutable labels such that $B_t[I,I]$ is mutation-cyclic in the sense of Theorem~\ref{thm:R3}. Then every quantum cluster monomial of $s$ is positive in $t$.
+\end{corollary}
+\begin{proof}
+Apply Theorem~\ref{thm:R3} to the pattern of Lemma~\ref{lem:freeze}; the variables of $s$ outside $I$ are frozen.
+\end{proof}
+
+\begin{remark}[novelty]
+Theorem~\ref{thm:R3} is the mutation-cyclic half of Tang's rank-three claim \cite[Theorem~1.1]{tang-r3}, whose proof uses the unrefereed mutation-acyclic preprint \cite{tang-acyc} for the rank-two input. The argument above is Tang's; the only new ingredient is Lemma~\ref{lem:B}, which replaces that input by Rupel's refereed theorem. The proof of Lemma~\ref{lem:B} is short, and it may well appear elsewhere; we did not find it in the sources we checked. The mutation-acyclic rank-three case still depends on \cite{tang-acyc}.
+\end{remark}
+
+\section{A span lemma and a vertex lemma}\label{sec:span}
+Let $C=P_{ab}(W)$. A \emph{$C$-monomial} is a based monomial $M_t(h)$ with $t\in C$ and $h_a,h_b\ge0$. Since $X_{j;t}$ for $j\ne a,b$ does not depend on $t\in C$, a $C$-monomial is a power of $v$ times a based monomial in the variables frozen for $C$ times a quantum cluster monomial of the rank-two pattern of Lemma~\ref{lem:freeze}. A vertex $s\in C$ is a \emph{host} of a $C$-monomial $Z$ if $Z=M_s(h')$ with $h'_a,h'_b\ge0$.
+
+\begin{lemma}\label{lem:F}
+Let $x\in\cF$ be Laurent in every seed of $C$, and suppose $x=\sum_{j=1}^rc_jZ_j$ with pairwise distinct $C$-monomials $Z_j$ and $c_j\in\Q(v)\setminus0$. Then:
+\begin{enumerate}
+\item for every $j$ and every host $s$ of $Z_j$, with $Z_j=M_s(h')$, we have $c_j=[x]_s(h')$; in particular $c_j\in\Z[v^{\pm1}]$ and the decomposition is unique;
+\item if every $Z_j$ has a host $s_j$ with $[x]_{s_j}(h'_j)\in\N[v^{\pm1}]$, then $x$ is positive in every seed of $C$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(1) Fix $j$ and a host $s$. Write $Z_i=v^{e}M(f)Y_i$ with $M(f)$ a monomial in the variables frozen for $C$ and $Y_i$ a quantum cluster monomial of the rank-two pattern. Multiplying by $M(f)$ changes only coordinates outside $\{a,b\}$, and $Y_i$ is positive in $s$ by Corollary~\ref{cor:B}. Specializing $v$ and all variables other than $X_a,X_b$ to $1$ (Lemma~\ref{lem:spec} for the rank-two pattern), the image $\pi(Y_i)$ is a classical coefficient-free cluster monomial of the rank-two cluster algebra of $B_W[\{a,b\}]$, and its support in the cluster of $s$ is the projection of $\supp_sY_i$. If $\pi(Y_i)$ is a cluster monomial of the cluster of $s$, then all monomials of $Y_i$ in $s$ have the same $\{a,b\}$-part and their coefficients lie in $\N[v^{\pm1}]$ and sum to $1$ at $v=1$; so $Z_i=v^{e'}M_s(h'')$ with $h''_a,h''_b\ge0$, and $e'=0$ by bar invariance. Since $Z_i\ne Z_j$, $h''\ne h'$. Otherwise, by the proper Laurent monomial property \cite[Proposition~6.7]{cl}, which follows from positivity (here Corollary~\ref{cor:B} specialized) and positivity of denominator vectors \cite[Theorem~6.3]{cl}, every monomial of $\pi(Y_i)$ in the cluster of $s$ has a negative $a$- or $b$-exponent, hence so does every monomial of $Z_i$ in $s$. In both cases $Z_i$ contributes nothing at $M_s(h')$, so the coefficient of $M_s(h')$ in $x$ is $c_j$.
+(2) By (1) every $c_j\in\N[v^{\pm1}]$, and every $Z_j$ is positive in every seed of $C$ by Corollary~\ref{cor:B}.
+\end{proof}
+
+By (1) the decomposition, if it exists, can be read off from the monomials of $x$ with $h_a,h_b\ge0$ in the seeds of $C$. The identity $x=\sum c_jZ_j$ is a quantum identity; a classical decomposition at $v=1$ does not imply it.
+
+\begin{lemma}\label{lem:V}
+Let $x$ be a quantum cluster variable, $t$ a seed and $h$ a vertex of the Newton polytope $\mathrm{conv}\,\supp_t x\subset\R^m$ (frozen coordinates included). Then $[x]_t(h)=1$.
+\end{lemma}
+\begin{proof}
+For $\xi\in\R^m$ and $0\ne f\in\cT_t$ let $\mathrm{in}_\xi f$ be the sum of the terms of $f$ of largest $\xi$-weight. Since $\cT_t$ is a $\Z^m$-graded domain, $\mathrm{in}_\xi(fg)=\mathrm{in}_\xi f\cdot\mathrm{in}_\xi g$. Follow a mutation path from $t$ to a seed containing $x$, expressing all variables in $\cT_t$. We claim there is a finite set $\mathcal H$ of hyperplanes such that on each connected component of $\R^m\setminus\bigcup\mathcal H$, at each seed of the path, every variable has initial form $v^{s_i}M_t(\eta_i)$ with $\eta_i$ constant on the component, and $\{\eta_1,\dots,\eta_m\}$ is a basis of $\Z^m$. At $t$ take $\eta_i=e_i$. At a mutation in direction $k$, the two terms of $X_kX'_k$ given by \eqref{eq:exchange} are, up to powers of $v$, products of current variables, with initial forms $v^{\cdot}M_t(u'_\pm)$, $u'_\pm=\sum_i[\pm\tilde b_{ik}]_+\eta_i$. Since $\tilde b^k\ne0$ and the $\eta_i$ form a basis, $u'_+\ne u'_-$. Off the hyperplane $\xi\cdot(u'_+-u'_-)=0$ (one per current component) the initial form of $X_kX_k'$ is a single term, and since $\mathrm{in}_\xi X_k$ is a unit, $\mathrm{in}_\xi X'_k=v^{s}M_t(u'_\pm-\eta_k)$. The new exponents again form a basis. Now choose $\xi$ in the open normal cone of $h$, off $\bigcup\mathcal H$. Then $\mathrm{in}_\xi x=[x]_t(h)M_t(h)$ and also $\mathrm{in}_\xi x=v^sM_t(\eta)$, so $[x]_t(h)=v^s$, and bar invariance of $x$ forces $s=0$.
+\end{proof}
+The same proof gives the classical statement. We have not searched the literature for Lemma~\ref{lem:V}; it is elementary and may be known.
+
+\begin{definition}\label{def:derplus}
+$\Der^+(x)$ is the smallest set of tree vertices such that (start) every vertex whose cluster contains $x$ lies in it, and (span) if $C=P_{ab}(W)$, $x=\sum_jc_jZ_j$ as in Lemma~\ref{lem:F}, and every $Z_j$ either has a host in $\Der^+(x)$ or equals $M_s(h')$ for a host $s$ at which $h'$ is a vertex of the Newton polytope of $x$, then $C\subseteq\Der^+(x)$.
+\end{definition}
+
+\begin{theorem}\label{thm:Fprime}
+$x$ is positive in every seed of $\Der^+(x)$, and $\Der(x)\subseteq\Der^+(x)$.
+\end{theorem}
+\begin{proof}
+In the span rule each $c_j$ equals $[x]_s(h')$ for every host $s$ (Lemma~\ref{lem:F}(1)); it lies in $\N[v^{\pm1}]$ by induction if $s$ is derived and equals $1$ by Lemma~\ref{lem:V} if $h'$ is a vertex. Lemma~\ref{lem:F}(2) concludes. The base rule of Definition~\ref{def:der} is the span rule with the single $C$-monomial $x$ hosted at $S$, and the move rule is the span rule with the decomposition of Lemma~\ref{lem:D}, hosted at $W[a],W,W[b]$.
+\end{proof}
+To apply Theorem~\ref{thm:Fprime} to an instance one must verify the quantum identity $x=\sum c_jZ_j$ exactly, and each vertex claim by an integer vector $\xi$ with $\xi\cdot h'>\xi\cdot u$ for all other $u\in\supp_sx$ in the full exponent lattice.
+
+\section{The geodesic scheme fails}\label{sec:SC}
+For a cluster variable $x$ and a vertex $T$ let $\delta(x,T)$ be the least tree distance from $T$ to a vertex whose cluster contains $x$. Tang's rank-three proof is an induction on $\delta$ along geodesics. In general rank it reads as follows.
+
+\begin{definition}
+A pair $(x,T)$ satisfies (SC$^*$) if some vertex $S_0\ni x$ with $\mathrm{dist}(S_0,T)=\delta(x,T)$ has a reduced word to $T$ that uses at most two labels, or whose maximal terminal two-label segment, with first label $a$, other label $b$ and initial vertex $W$, satisfies $\SC_a$ at $W[a]$ or $\SC_b$ at $W[b]$ (Lemma~\ref{lem:A}).
+\end{definition}
+
+\begin{proposition}\label{prop:geo}
+If every pair $(x,T)$ of a pattern satisfies (SC$^*$), then every quantum cluster monomial of the pattern is positive in every seed.
+\end{proposition}
+\begin{proof}
+Strong induction on $N=\delta(x,T)$. Take $S_0$ as in (SC$^*$). With at most two labels, $T$ is in a base chain. Otherwise, if the segment has length $\ell\ge2$, then $\delta(x,W)\le N-\ell$ and $\delta(x,W[a]),\delta(x,W[b])\le N-\ell+1<N$, so $x$ is positive in all three; by Lemma~\ref{lem:A} the hypothesis is $\NN_W$, and Lemma~\ref{lem:D} gives positivity on $P_{ab}(W)\ni T$.
+\end{proof}
+
+\begin{theorem}\label{thm:SCfalse}
+For each line of Table~\ref{tab:SC}, let $T$ carry the listed principal matrix $B_T$ with symmetrizer $D$, let $S_0$ be the vertex reached from $T$ by the reversed word, and let $x=X_{i_0;S_0}$, where $i_0$ is the first letter of the word from $S_0$ to $T$. Then, in every quantum pattern with principal part $B_T$ at $T$ and any integral compatible frozen part: $\delta(x,T)=5$; $S_0$ is the only vertex at distance $5$ from $T$ whose cluster contains $x$; and along its word $\NN_W(x;a,b)$, $\SC_a$ and $\SC_b$ all fail. Hence (SC$^*$) fails at $(x,T)$.
+\end{theorem}
+\begin{proof}
+The program \texttt{sc15.py} computes the classical coefficient-free cluster variables as exact Laurent polynomials and compares them as polynomials in the cluster of $T$ (Section~\ref{sec:comp}, item~(c)). It shows that $\pi(x)$ is not a cluster variable of any seed at distance less than $5$, that exactly one reduced word of length $5$ from $T$ creates it, and that $\pi(x)$ has the listed monomial in $W$. By Lemma~\ref{lem:spec}, equal quantum cluster variables have equal specializations, and every classical monomial is the projection of a quantum one. So the three statements hold for every frozen part, and $\NN_W$ fails; Lemma~\ref{lem:A} gives the failure of $\SC_a$ and $\SC_b$.
+\end{proof}
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{llllll}
+\hline
+ & $D$ & word $S_0\to T$ & $W$ & $(a,b)$ & monomial of $\pi(x)$ in $W$\\
+\hline
+1 & $(1,1,1,1)$ & $1,0,3,1,0$ & $T(0,1)$ & $(1,0)$ & $(-2,-1,16,-1)$\\
+2 & $(1,1,1,1)$ & $3,0,1,3,0$ & $T(0,3)$ & $(3,0)$ & $(-2,-2,72,-1)$\\
+3 & $(2,2,2,3)$ & $2,0,3,0,2$ & $T(2,0)$ & $(0,2)$ & $(-2,26,-1,-4)$\\
+4 & $(2,2,2,3)$ & $3,0,1,3,0$ & $T(0,3)$ & $(3,0)$ & $(-3,-3,156,-1)$\\
+5 & $(2,3,6,1)$ & $3,0,1,0,3$ & $T(3,0)$ & $(0,3)$ & $(-1,-2,10,-1)$\\
+6 & $(2,3,1,1)$ & $0,2,1,2,0$ & $T(0,2)$ & $(2,0)$ & $(-1,0,-2,4)$\\
+7 & $(1,1,1,1)$ & $0,1,2,1,0$ & $T(0,1)$ & $(1,0)$ & $(-1,-2,-4,30)$\\
+8 & $(2,2,2,3,1)$ & $0,3,4,3,0$ & $T(0,3)$ & $(3,0)$ & $(-1,2,40,-1,-6)$\\
+\hline
+\end{tabular}
+\caption{Pairs at which (SC$^*$) fails. $W$ is given by the word read from $T$. The matrices $B_T$ are listed in the text.}\label{tab:SC}
+\end{table}
+
+The matrices $B_T$ (rows listed, labels $0,1,\dots$) are:
+(1) Markov quiver plus $0\to3$, $1\to3$: $(0,2,-2,1;\,-2,0,2,1;\,2,-2,0,0;\,-1,-1,0,0)$;
+(2) Markov plus double arrows $0\Rightarrow3\Rightarrow1$: $(0,2,-2,2;\,-2,0,2,-2;\,2,-2,0,0;\,-2,2,0,0)$;
+(3) $(0,2,-2,3;\,-2,0,2,0;\,2,-2,0,0;\,-2,0,0,0)$;
+(4) $(0,2,-2,3;\,-2,0,2,-3;\,2,-2,0,0;\,-2,2,0,0)$;
+(5) $(0,3,-6,-1;\,-2,0,4,0;\,2,-2,0,0;\,2,0,0,0)$;
+(6) $(0,3,-1,0;\,-2,0,1,0;\,2,-3,0,-1;\,0,0,1,0)$;
+(7) oriented four-cycle with double arrows: $(0,2,0,-2;\,-2,0,2,0;\,0,-2,0,2;\,2,0,-2,0)$;
+(8) $(0,2,-2,3,0;\,-2,0,2,0,0;\,2,-2,0,0,0;\,-2,0,0,0,1;\,0,0,0,-3,0)$.
+Lines 1, 2 and 7 are skew-symmetric, where positivity itself is Davison's theorem; lines 3 to 6 and 8 involve incomparable widths. The expansion of $x$ in $T$ has $131$, $497$, $329$, $3391$, $64$, $27$, $91$ and $187$ monomials respectively. All eight words use three labels, and in each case the rank-three submatrix on these labels is mutation-acyclic: it is acyclic at $T$ in seven lines, and in line~6 one mutation at label $2$ makes it acyclic. This is consistent with Proposition~\ref{prop:E}. Positivity at these pairs is therefore not in doubt; three of them are covered by certified derivations (Section~\ref{sec:comp}, item~(d)). What fails is the geodesic scheme.
+
+\section{The first scattering correction between incomparable widths}\label{sec:scat}
+For a charge $u\in\N^n\setminus0$ put $Z_u=M(\tB u)$ and $\Omega(u,w)=\Lambda(\tB u,\tB w)=u^TDBw$, so that $Z_uZ_w=v^{\Omega(u,w)}Z_{u+w}$ and $\Lambda(\tB u,m)=\sum_iu_id_im_i$. For an integer $d\ge1$, a type $\epsilon\in\{0,1\}$ and a central letter $U$ (a power of $v$, or an indeterminate) put
+\[
+A_{d,\epsilon}(UZ_u)=\exp\Big(\sum_{\ell\ge1}\frac{(-1)^{(\ell-1)\epsilon}U^\ell Z_{\ell u}}{\ell\,(v^{d\ell}-v^{-d\ell})}\Big).
+\]
+The initial walls of the quantum cluster scattering diagram are $A_{d_i,1}(Z_{e_i})$. Call the factor allowed if $d\mid\Lambda(\tB u,m)$ for all $m\in\Z^m$; the initial walls are allowed. For charges $\alpha,\beta$ as below, products are taken in the completion of the span of the $Z_{a\alpha+b\beta}$ ($a,b\in\N$) with respect to $a+b$, and the adjoint action on $M(m)$ in the corresponding completion of $\cT$.
+
+\begin{lemma}\label{lem:adj}
+Let $H=\sum_{k\ge1}L_kZ_{ku}$ with central coefficients $L_k$, and $\sigma=\Lambda(\tB u,m)$. Then $e^HM(m)e^{-H}=\sum_{j\ge0}[z^j]F_\sigma(z)\,M(m+j\tB u)$, where $F_\sigma(z)=\exp\big(\sum_kL_k(v^{k\sigma}-v^{-k\sigma})z^k\big)$.
+\end{lemma}
+\begin{proof}
+$Z_{ku}M(m)=v^{2k\sigma}M(m)Z_{ku}$, so $e^HM(m)e^{-H}=M(m)\exp\big(\sum_kL_k(v^{2k\sigma}-1)Z_{ku}\big)$, the $Z_{ku}$ commuting with each other. Finally $M(m)Z_{ju}=v^{-j\sigma}M(m+j\tB u)$, which amounts to the substitution $z\mapsto v^{-\sigma}z$.
+\end{proof}
+
+\begin{proposition}\label{prop:semigroup}
+Let $A_\alpha=A_{d,\epsilon}(UZ_\alpha)$ and $A_\beta=A_{e,\epsilon'}(U'Z_\beta)$ be allowed, with $K=\Omega(\alpha,\beta)>0$. Put $g=\gcd(d,e)$, $X=d/g$, $Y=e/g$, $L=\mathrm{lcm}(d,e)$, and let $S=\N X+\N Y$.
+\begin{enumerate}
+\item Let $\Pi=A_\beta^{-1}A_\alpha A_\beta A_\alpha^{-1}$, so that $A_\alpha A_\beta=A_\beta\,\Pi\,A_\alpha$. In every factorization of $\Pi$ into elements $\exp(H_\rho)$ with $H_\rho$ supported on rays $\rho$ of the open cone spanned by $\alpha,\beta$, the factor on the ray of $\alpha+\beta$ has coefficient
+\[
+L_{\alpha+\beta}=UU'\,\frac{v^K-v^{-K}}{(v^d-v^{-d})(v^e-v^{-e})}
+\]
+at $Z_{\alpha+\beta}$. Its first-order action on $M(m)$, the coefficient of $M(m+\tB(\alpha+\beta))$, is $P(\sigma)=L_{\alpha+\beta}(v^\sigma-v^{-\sigma})$ with $\sigma=\Lambda(\tB(\alpha+\beta),m)\in g\Z$.
+\item $P(\sigma)/(UU')\in\Z[v^{\pm1}]$ for every $\sigma\in g\Z$. For $\sigma=gs$ with $s>0$, its coefficients are nonnegative if and only if $s\in S$; if $s\notin S$, one coefficient equals $-1$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(1) Allowedness gives $d\mid K$, $e\mid K$ and $\sigma\in d\Z+e\Z=g\Z$. Let $X_1=UZ_\alpha/(v^d-v^{-d})$ and $Y_1=U'Z_\beta/(v^e-v^{-e})$ be the linear terms of $\log A_\alpha$ and $\log A_\beta$, and grade by bidegree in $(\alpha,\beta)$. Since $A_\alpha A_\beta A_\alpha^{-1}=\exp(\log A_\beta+R)$ with $R$ of bidegrees $(a,b)$, $a,b\ge1$, and $R_{(1,1)}=[X_1,Y_1]$, the Baker--Campbell--Hausdorff formula shows that $\log\Pi$ has bidegrees with $a,b\ge1$ and $(\log\Pi)_{(1,1)}=[X_1,Y_1]=UU'(v^K-v^{-K})Z_{\alpha+\beta}/((v^d-v^{-d})(v^e-v^{-e}))$. In a product of ray factors, bidegree $(1,1)$ arises only from the factor on the ray of $\alpha+\beta$. The action follows from Lemma~\ref{lem:adj}.
+(2) Put $q=v^{2g}$, so $v^n-v^{-n}=v^{-n}(q^{n/g}-1)$ for $g\mid n$. Up to a monomial in $v$ with coefficient $+1$,
+\[
+\frac{P(\sigma)}{UU'}\doteq\frac{q^{K/g}-1}{q^{XY}-1}\cdot\frac{(q^{XY}-1)(q^s-1)}{(q^X-1)(q^Y-1)}=\Big(\sum_{j=0}^{K/L-1}q^{jXY}\Big)\,(1-q^s)H_S(q),
+\]
+using $L=gXY$, $L\mid K$, and $H_S(q)=\sum_{n\in S}q^n=(1-q^{XY})/((1-q^X)(1-q^Y))$ for coprime $X,Y$. The second fraction is a polynomial: the cyclotomic factors of $(q^X-1)(q^Y-1)$ are $\Phi_1^2$ and distinct $\Phi_k$ with $1<k\mid X$ or $1<k\mid Y$, each dividing $q^{XY}-1$, and $q^s-1$ supplies the second $\Phi_1$. The coefficient of $q^N$ in $(1-q^s)H_S$ is $[N\in S]-[N-s\in S]$. If $s\in S$ then $S+s\subseteq S$ and all coefficients are $\ge0$. If $s\notin S$, the coefficient at $q^s$ is $-1$; in the full product the other contributions at $q^s$ come from degrees $s-jXY<0$, since $s$ is at most the Frobenius number $XY-X-Y$.
+\end{proof}
+
+For comparable widths $S=\N$ and no sign occurs. For widths $2$ and $3$ with $K=6$ and $\sigma=1$ the coefficient is $[6]_v/([2]_v[3]_v)=v^2-1+v^{-2}$, with $[n]_v=(v^n-v^{-n})/(v-v^{-1})$.
+
+\begin{remark}\label{rem:wild}
+If $b_{ij}\ne0$ and $d_i=gX$, $d_j=gY$ with coprime $X,Y\ge2$, then $Xb_{ij}=-Yb_{ji}$ gives $Y\mid b_{ij}$ and $X\mid b_{ji}$, so $|b_{ij}b_{ji}|=XYk^2\ge6$ and the rank-two subseed is wild. For the Cartan companion $A$ of the subseed ($a_{ii}=2$, $a_{ij}=-|b_{ij}|$) the matrix $DA$ is symmetric, and $\tfrac12u^TDAu$ equals $d_i+d_j-d_i|b_{ij}|=g(X+Y-XYk)<0$ at $u=e_i+e_j$, because $(X-1)(Y-1)\ge2$. Real roots have positive value, so $e_i+e_j$ is not a real root. We expect, but do not prove here, that the gap exponents of Proposition~\ref{prop:semigroup} only occur off the cluster complex, consistent with the nonpositivity results of \cite{nak22,cfmm}.
+\end{remark}
+
+\section{Row gcds and the folding hypothesis}\label{sec:fold}
+
+\begin{lemma}\label{lem:G}
+For a skew-symmetrizable $B$ and a mutable $i$ let $g_i(B)=\gcd_j|b_{ij}|$. Then $g_i(\mu_kB)=g_i(B)$ for every $k$.
+\end{lemma}
+\begin{proof}
+Suppose $r$ divides every $b_{ij}$. If $i=k$ the row is negated. If $i\ne k$, then $b'_{ik}=-b_{ik}$ and $b'_{ij}=b_{ij}+\mathrm{sgn}(b_{ik})[b_{ik}b_{kj}]_+$, and $r\mid b_{ik}$. So $r\mid g_i(\mu_kB)$, and mutation is an involution.
+\end{proof}
+
+\begin{corollary}\label{cor:F}
+Condition (F): $\mathrm{lcm}_id_i$ divides $d_ig_i$ for every mutable $i$, equivalently $\mathrm{lcm}_id_i$ divides every entry of $DB$, holds at one seed if and only if it holds at every seed of the mutation class. If $B$ is indecomposable, a lift of each $i$ to $r_i$ copies with $r_i\mid g_i$ and $b^\sharp_{i\alpha,j\beta}=b_{ij}/r_i$, $d^\sharp_{i\alpha}=r_id_i$, is skew-symmetric for some choice of the $r_i$ exactly when (F) holds.
+\end{corollary}
+\begin{proof}
+The first claim is Lemma~\ref{lem:G}, since $d_i\gcd_j b_{ij}=\gcd_j d_ib_{ij}$. The lift is skew-symmetric iff $r_id_i=r_jd_j$ whenever $b_{ij}\ne0$, that is, iff $r_id_i$ is a constant $c$; this requires $d_i\mid c$ and $c\mid d_ig_i$ for all $i$, which is possible iff $\mathrm{lcm}_id_i\mid d_ig_i$ for all $i$.
+\end{proof}
+Condition (F) is the hypothesis of the folding argument of the notes (Section~\ref{sec:conditional}). A direct check of the matrices shows that among those of the $32$ test classes of Section~\ref{sec:comp} that are not skew-symmetric, only two satisfy (F): the Markov matrix with $D=(3,3,3)$ plus a vertex of width $2$, and the mutation-cyclic triangle with $D=(2,3,6)$. All other incomparable-width classes on which the calculi were tested lie outside the folding route.
+
+\section{Computations}\label{sec:comp}
+All programs use exact integer or rational arithmetic in plain Python without third-party packages. Commands and logs are listed in the accompanying README. Classical cluster variables are coefficient-free, quantum computations are over $\Z[v^{\pm1}]$. In the derivation calculi, seeds inside an exchange-graph ball are identified by their $g$-vectors with respect to the base seed, which determine cluster variables by \cite{ghkk}.
+
+\smallskip\noindent\textbf{(a) Proposition~\ref{prop:semigroup}} (\texttt{general.py}, \texttt{general.log}). The criterion was checked in $19{,}734$ cases ($d,e\le12$, $K\in\{L,2L,3L\}$, $0<\sigma\le60$), and the first-order coefficient was compared with an independent integral computation of the adjoint action (\texttt{atoms.py}) on $882$ test exponents, including mixed signs.
+
+\smallskip\noindent\textbf{(b) Rank two} (\texttt{qr2.py}, \texttt{qr2.log}). All cluster variables of the coefficient-free patterns $(b,c)\in\{(1,1),(1,2),(2,1),(1,3),(3,1)\}$ were computed exactly in the initial seed by noncommutative division ($20$ per pattern, giving $5,6,6,8,8$ distinct variables); all are positive. This is the finite-type input of Corollary~\ref{cor:B}. As a check of Lemma~\ref{lem:B}, not used in any proof, $80$ random rank-two compatible pairs with $0$ to $2$ frozen rows gave positive cluster variables up to $5$ steps in each direction ($3$ steps when $|b_{12}b_{21}|>4$).
+
+\smallskip\noindent\textbf{(c) Theorem~\ref{thm:SCfalse}} (\texttt{sc15.py}, \texttt{sc15.log}; about one second). Seeds at distance less than $5$ are first compared by evaluation at a random point modulo $2^{61}-1$; distinct values prove distinct Laurent polynomials, and every equality of values is confirmed on the full polynomials, so the result is exact. The program also asserts Lemma~\ref{lem:A} in each case.
+
+\smallskip\noindent\textbf{(d) Derivation calculus} (\texttt{sc16.py}, \texttt{sc16run.py}, \texttt{sc17.py}, \texttt{sc18.py}, \texttt{sc19.py}). $\NN$ is decided by tropical certificates, which are rigorous given classical positivity \cite{ghkk}, with an exact bivariate fallback; on the class of line~2 of Table~\ref{tab:SC} at radius $6$ the two methods agree on all $1{,}164$ values (\texttt{sc17\_K4\_R6.log}). In optimistic mode undecided values count as true, so a seed reported underived lies outside every derivation whose seeds stay within the ball. Results: (i) for the Markov matrix and the mutation-cyclic triangle with $D=(2,3,6)$, every seed within radius $6$ is derived for every initial variable (\texttt{sc18.log}), as Theorem~\ref{thm:R3} predicts. (ii) In rank four, at radius $8$, every tested class has underived seeds at distance $5$ or $6$ from the base seed (\texttt{sc16\_opt\_R8.log}); for $x=x_0$: derived $266$ of $268$ seeds at distance $5$ and $772$ of $796$ at distance $6$ for the classes of lines~2 and~4 (with the matrix at the base seed); $189/189$ and $529/535$ for line~1; $202/204$ and $568/586$ for line~7; $159/159$ and $438/442$ for the mutation-cyclic $(2,3,6)$ triangle with a fourth vertex of width $1$. Adding Tang's unrefereed rank-three theorem as a base rule still leaves $12$ of $796$ seeds at distance $6$ underived for these two classes (\texttt{sc16\_opt\_rank3\_R8.log}). (iii) The four rank-three mutation-acyclic classes tested are also incomplete at radius $6$, with every $\NN$ value decided exactly (\texttt{sc18.log}; see also \texttt{sc18\_R7.log}); positivity there is known by other means only for the skew-symmetric one \cite{dav}. (iv) Certified derivations: for lines 1, 6 and 8 of Table~\ref{tab:SC} the program \texttt{sc19.py} prints a derivation of $T$ (with non-geodesic moves) and re-checks the $\NN$ condition of every move on full Laurent polynomials (\texttt{sc19.log}, \texttt{sc19\_rank5.log}). By Theorem~\ref{thm:der}, $x$ is positive in $T$ at these three pairs, with refereed inputs only, for every compatible frozen part. For the other five lines no derivation exists within radius $6$.
+
+\smallskip\noindent\textbf{(e) Span--vertex calculus} (\texttt{r3closure.py}, \texttt{r3extra.py}, \texttt{r3qcert.py}, \texttt{r3qcertall.py}, \texttt{r3spanstat.py}, \texttt{r3recheck.py}). The closure is a classical screen: the residual of a span decomposition is tested at three random points modulo $2^{61}-1$, which detects a nonzero residual with overwhelming probability but does not prove that it vanishes. Within radius $5$, every seed lies in $\Der^+(x)$ for every initial variable in all $32$ test classes ($122$ pairs; \texttt{r3closure\_all\_R5v.log}, \texttt{r3extra\_R5.log}), including the seeds left underived in (d)(ii) at distance $5$. Of the $7{,}745$ chains analysed inside the radius-$4$ balls of $78$ pairs in $21$ classes (chains cut by the boundary to fewer than three seeds were skipped), $7{,}700$ are in the span inside the ball and the remaining $45$ after extending the chain beyond the ball (\texttt{r3spanstat\_R4.log}, \texttt{r3recheck\_R4.log}). Exact quantum certificates, with principal coefficients at $S_0$ and vertex certificates in the full lattice: for the classes of lines~2 and~4 of Table~\ref{tab:SC} with the matrix at $S_0$, $x=x_0$ and $T=S_0(0,3,1,0,3)$, a derivation with three chains, the last with $13$ (respectively $16$) monomials, one justified by a vertex certificate (\texttt{r3qcert\_K4\_03103.log}, \texttt{r3qcert\_M23\_03103.log}); for the acyclic class $B=(0,3,0;\,-2,0,1;\,0,-3,0)$, $D=(2,3,1)$, all $59$ seeds within radius $5$ for each of $x_0,x_1,x_2$ (\texttt{r3qcertall\_acyclin\_R5.log}). These are finite statements for one quantum pattern, which could also be checked by direct expansion (as \texttt{r3direct.log} does for two seeds); they show that the mechanism works quantumly, including for incomparable widths outside condition (F).
+
+\section{The remaining obstruction: imaginary components}\label{sec:obstruction}
+Theorem~\ref{thm:Fprime} would settle the problem if $\Der^+(x)$ were always the whole tree. The span condition held on every chain analysed in Section~\ref{sec:comp}, item~(e). It fails on chains of the following kind, found in separate computations.
+
+\begin{proposition}\label{prop:imag}
+Let $B=(0,3,-1;\,-2,0,1;\,2,-3,0)$ with $D=(2,3,1)$, a mutation-acyclic class, take principal coefficients at $S_0$, and let $x=X_{2;S_0}$, $W=S_0(2,0,1,2)$ and $C=P_{01}(W)$; at $W$, $b_{01}=-3$ and $b_{10}=2$. Then, in $\cT_W$ with exponents written as (mutable $|$ frozen),
+\[
+x=M(0,0,-1|0,0,0)+[2]_vM(1,0,-2|1,1,2)+M(0,1,-2|2,1,3)+G',
+\]
+\[
+G'=M(h)+M(h+\tilde b^0_W)+M(h-\tilde b^1_W),\qquad h=(-1,-1,1|0,0,1).
+\]
+The first three terms are the $C$-monomials read from the seeds of $C$ at chain distance at most $4$ from $W$. Consequently $x$ is not a combination of $C$-monomials hosted at those seeds. Specializing all variables other than $X_{0;W},X_{1;W}$ to $1$ and $v$ to $1$ sends $G'$ to $x_0^{-1}x_1^{-1}(1+x_1^2+x_0^3)$, an element of the rank-two cluster algebra with denominator vector $(1,1)$; since $d_0=2$ and $d_1=3$, this vector has negative value for the form of Remark~\ref{rem:wild}.
+\end{proposition}
+\begin{proof}
+Exact computation (\texttt{r3rank3imag.py}, \texttt{r3rank3imag.log}), which prints $\tB_W$ and all exponents. If $x$ were a combination of $C$-monomials hosted within this range, Lemma~\ref{lem:F}(1) would determine the coefficients from the local parts, and the residual $G'$ would vanish.
+\end{proof}
+
+The same computation shows that $x$ is positive in the chain seeds at distance at most $4$ from $W$, by direct expansion. By Lemma~\ref{lem:F}(1), $x$ is a finite combination of $C$-monomials at all if and only if $G'$ is; we expect that it is not, but we have not proved it. A similar residual occurs in rank five, at line~8 of Table~\ref{tab:SC}: along the chain $P_{30}(W)$, which has $b_{30}b_{03}=-6$ and widths $3$ and $2$, the classical decomposition leaves the residual $6$ times a sum of three monomials, unchanged when the window grows from $2$ to $6$ chain steps (\texttt{r3rank5.log}). In that example $x$ is positive in the chain seeds at distance at most $4$ (\texttt{r3rank5pos.log}), and the pair is derived through other chains anyway (Section~\ref{sec:comp}, item~(d)(iv)). No imaginary residual occurred among the analysed chains of the skew-symmetric affine and wild test classes.
+
+What a proof along these lines would need is a rank-two statement for such non-cluster elements: positivity, in every seed of the chain, of the elements that actually occur as residuals, together with a span lemma that admits them. For type $(2,3)$ this cannot be a general positivity statement, since the quantum greedy element with denominator vector $(3,4)$ has the coefficient $v^2-1+v^{-2}$ \cite{llrz14} and quantum theta functions can be nonpositive \cite{cfmm,nak22}. For the coefficient-free quantum element $G=M(1,-1)+M(-1,-1)+M(-1,2)$ of the rank-two pattern with $B=\begin{pmatrix}0&-2\\3&0\end{pmatrix}$ and $D=(3,2)$, which has the same shape, we checked positivity in the chain seeds at distance at most $5$, where its denominator vectors are $(1,1),(1,2),(3,2),(3,7),(11,7),(11,26)$ (\texttt{r3imag.log}, \texttt{r3imag2.log}); none of them is $(3,4)$. We note, without drawing a conclusion, that the denominator vector $(1,1)$ is the direction of the first nonpositive scattering correction of Proposition~\ref{prop:semigroup} for widths $2$ and $3$.
+
+The obstruction is therefore: for a quantum cluster variable $x$ and a seed $T$ at which every rank-two chain through $T$ either has $T$ at its bottom or has an imaginary component of $x$, neither Lemma~\ref{lem:D} nor Lemma~\ref{lem:F} applies. In our computations such chains are wild with incomparable widths $2$ and $3$. Completeness of $\Der^+$ is open, with no counterexample within the computed radii.
+
+\section{Results depending on unrefereed or unverified inputs}\label{sec:conditional}
+The project notes contain further results. We list them separately because each depends on an unrefereed preprint or was not re-verified line by line for this paper. None of them is used above.
+\begin{enumerate}
+\item \emph{Folding} (notes \texttt{folding.md}, by OpenAI Codex). Under condition (F) of Corollary~\ref{cor:F}, all quantum cluster monomials are positive in all seeds, by a projection from a skew-symmetric lift and Davison's theorem \cite{dav}. The only external input is refereed, but we have not re-verified the projection argument for this paper. By Corollary~\ref{cor:F} the hypothesis is a property of the mutation class.
+\item \emph{Prime-power symmetrizers} (notes \texttt{prime.md}, by OpenAI Codex). If $d_i=cp^{s_i}$ for one prime $p$, every quantum theta series, hence every cluster monomial, is positive. This uses two-alphabet Schur positivity from \cite[Proposition~6.2, Theorem~6.5, (7.6)]{tang-ii} and the scattering formalism and cluster monomial identification of \cite{tang-theta}, both unrefereed.
+\item \emph{Double-string packets} (notes \texttt{general.md}, Theorem~2). For arbitrary widths, the reordered product of two allowed factors is a product of packets whose action is positive on a semigroup of exponents, which describes every rank-two quantum cluster scattering diagram; conditional on \cite{tang-ii}. The exact factorizations of item~(a) of Section~\ref{sec:comp} ($529$ packets through height $5$ in $12$ width pairs, \texttt{general.log}) are consistent with it and independent of the preprint.
+\item \emph{Mutation-acyclic patterns and rank three.} Tang's claims \cite{tang-acyc,tang-r3}; with them, the freezing argument of Corollary~\ref{cor:triple} extends to any three labels and to any mutation-acyclic set of labels.
+\end{enumerate}
+
+\section{Summary of dependencies}\label{sec:ledger}
+\begin{center}\small
+\begin{tabular}{lll}
+\hline
+Result & Status & Inputs\\
+\hline
+Lemmas \ref{lem:freeze}, \ref{lem:spec}, \ref{lem:C}--\ref{lem:A}, \ref{lem:V}, \ref{lem:G}; Prop.~\ref{prop:semigroup} & proved here & \cite{bz} only, or none\\
+Lemma \ref{lem:B} & proved here & \cite{bz}\\
+Corollary \ref{cor:B}, Lemma \ref{lem:D}, Theorem \ref{thm:der} & refereed inputs & \cite{bz,rup19}; finite computation (b)\\
+Corollary \ref{cor:four}, Theorem \ref{thm:R3}, Corollary \ref{cor:triple} & refereed inputs & as above; Prop.~\ref{prop:E} from \cite{tang-r3}, re-proved\\
+Lemma \ref{lem:F}, Theorem \ref{thm:Fprime} & refereed inputs & as above and \cite{cl}\\
+Theorem \ref{thm:SCfalse} & exact computation & (c)\\
+Certified pairs, Prop.~\ref{prop:imag} & exact computation & (d)(iv), (e), Section~\ref{sec:obstruction}\\
+Completeness of $\Der^+$; the full problem & open & \\
+Section \ref{sec:conditional} & conditional or not re-verified & \cite{tang-acyc,tang-r3,tang-ii,tang-theta}, notes\\
+\hline
+\end{tabular}
+\end{center}
+In the notes these results carry the labels Lemma~B (Lemma~\ref{lem:B}), Corollary~B, Lemmas~C, D, A, F, V, G, Theorem~4$'$ (Theorem~\ref{thm:der}), Corollary~4$'$.1 (Corollary~\ref{cor:four}), Proposition~E, Theorem~R3, Theorem~F$'$ and Proposition~1 (Proposition~\ref{prop:semigroup}). The finite-type span statement called Proposition~F2 in the notes is omitted, because one step of its proof is only sketched there.
+
+\begin{thebibliography}{99}\raggedright
+\bibitem{bz} A. Berenstein and A. Zelevinsky. Quantum cluster algebras. \emph{Advances in Mathematics} \textbf{195} (2005), 405--455. \href{https://arxiv.org/abs/math/0404446}{arXiv:math/0404446}.
+\bibitem{cl} P. Cao and F. Li. The enough $g$-pairs property and denominator vectors of cluster algebras. \emph{Mathematische Annalen} \textbf{377} (2020), 1547--1572. \href{https://arxiv.org/abs/1803.05281}{arXiv:1803.05281}.
+\bibitem{cfmm} M.-W. Cheung, J. B. Fr\'{\i}as-Medina and T. Magee. \emph{Algebras and Representation Theory} \textbf{27} (2024). \href{https://arxiv.org/abs/2007.02479}{arXiv:2007.02479}.
+\bibitem{dav} B. Davison. Positivity for quantum cluster algebras. \emph{Annals of Mathematics} \textbf{187} (2018). \href{https://arxiv.org/abs/1601.07918}{arXiv:1601.07918}.
+\bibitem{dm} B. Davison and T. Mandel. Strong positivity for quantum theta bases of quantum cluster algebras. \emph{Inventiones Mathematicae} \textbf{226} (2021), 725--843. \href{https://arxiv.org/abs/1910.12915}{arXiv:1910.12915}.
+\bibitem{ghkk} M. Gross, P. Hacking, S. Keel and M. Kontsevich. Canonical bases for cluster algebras. \emph{Journal of the American Mathematical Society} \textbf{31} (2018), 497--608. \href{https://arxiv.org/abs/1411.1394}{arXiv:1411.1394}.
+\bibitem{kkop} M. Kashiwara, M. Kim, S.-j. Oh and E. Park. Laurent family of simple modules over quiver Hecke algebras. \emph{Compositio Mathematica} \textbf{160} (2024). \href{https://arxiv.org/abs/2306.15181}{arXiv:2306.15181}.
+\bibitem{llrz14} K. Lee, L. Li, D. Rupel and A. Zelevinsky. \emph{Proceedings of the National Academy of Sciences USA} \textbf{111} (2014). Example of the greedy element $X[3,4]$ of type $(2,3)$ at the end of \S3.
+\bibitem{llrz16} K. Lee, L. Li, D. Rupel and A. Zelevinsky. \emph{Advances in Mathematics} \textbf{300} (2016), 360--389. \href{https://arxiv.org/abs/1405.2414}{arXiv:1405.2414}.
+\bibitem{nak21} T. Nakanishi. Synchronicity phenomenon in cluster patterns. \emph{Journal of the London Mathematical Society} \textbf{103} (2021), 1120--1152.
+\bibitem{nak22} T. Nakanishi. Pentagon relation in quantum cluster scattering diagrams. \href{https://arxiv.org/abs/2202.01588}{arXiv:2202.01588}.
+\bibitem{pa} ProofAtlas. \href{https://www.proofatlas.ai/open-problems/}{Open problems}, 5 December 2026 edition, problem 459.
+\bibitem{rup19} D. Rupel. Rank two non-commutative Laurent phenomenon and pseudo-positivity. \emph{Algebraic Combinatorics} \textbf{2} (2019), 1239--1273. \href{https://arxiv.org/abs/1707.02696}{arXiv:1707.02696}.
+\bibitem{tang-acyc} Q. Tang. Quantum Laurent positivity for mutation-acyclic cluster algebras. Hexagon preprint \href{https://hexagonmath.org/pdf/2609.00124v4}{2609.00124v4}, 2026. Unrefereed.
+\bibitem{tang-r3} Q. Tang. Quantum Laurent positivity in rank three. \href{https://arxiv.org/abs/2609.30387}{arXiv:2609.30387v1}, 2026. Unrefereed.
+\bibitem{tang-ii} Q. Tang. Another proof of quantum Laurent positivity, II. Hexagon preprint \href{https://hexagonmath.org/pdf/2611.00279v3}{2611.00279v3}, 2026. Unrefereed.
+\bibitem{tang-theta} Q. Tang. Finite quantum theta functions for skew-symmetrizable seeds. Hexagon preprint \href{https://hexagonmath.org/pdf/2610.00201v4}{2610.00201v4}, 2026. Unrefereed.
+\end{thebibliography}
+\end{document}
