@@ -1,5 +1,5 @@
-"""Round three: direct quantum positivity check of x along the rank-five wild chain P_{30}(W)
-(W = S0(0,3,4), matrices as in general2.md §3 line 8), where x has the imaginary component
+"""direct quantum positivity check of x along the rank-five wild chain P_{30}(W)
+(W = S0(0,3,4), matrices as in unpublished notes §3 line 8), where x has the imaginary component
 [6]_v * G (r3rank5q.py).  Principal coefficients at S0.  For k = 0, +-1, +-2, ... prints |x_{t_k}|
 and whether all coefficients lie in N[v^+-1]."""
 import sys, time

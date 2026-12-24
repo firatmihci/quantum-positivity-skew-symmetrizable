@@ -1,4 +1,4 @@
-"""Round two (continuation): independent check of the NN decisions used by sc16.py.
+"""independent check of the NN decisions used by sc16.py.
 
 NN_W(x; a, b) is decided here by exact bivariate arithmetic, with no tropical evaluation and no
 Kronecker packing: along the mutation path from W to S0 every cluster variable is specialized at

@@ -1,4 +1,4 @@
-"""Round three: closure of the derivation calculus with the SPAN rule (general3.md, Theorem F').
+"""closure of the derivation calculus with the SPAN rule (unpublished notes, Theorem F').
 
 Nodes: seeds within exchange-graph radius R of S0 (sc16.Ball, g-vector identification).
 x = x_{i0}(S0).

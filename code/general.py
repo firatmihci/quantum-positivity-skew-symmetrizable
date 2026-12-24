@@ -1,8 +1,8 @@
-"""Checks for general.md: incomparable widths in the two-wall product.
+"""Checks for unpublished notes: incomparable widths in the two-wall product.
 
 Part 1. First-order coefficient P(d,e,K,sigma) and the numerical-semigroup criterion.
 Part 2. Exact ray factorization of A_d(Z_a) A_e(Z_b) over Q(v), any widths, and
-        reconstruction of the double-string packets predicted in general.md, Theorem 2.
+        reconstruction of the double-string packets predicted in unpublished notes, Theorem 2.
 Part 3. Positivity of every ray action F_sigma for sigma in the ray semigroup, and
         explicit negative coefficients at gaps.
 All arithmetic is exact (integers, or the Q(v) field in qfrac.py).
@@ -11,7 +11,7 @@ import sys
 from math import gcd, lcm
 from itertools import product
 sys.path.insert(0, __file__.rsplit('/', 1)[0])
-import atoms  # integral adjoint action of allowed factors, from prime.md
+import atoms  # integral adjoint action of allowed factors
 from qfrac import Q
 
 ONE = Q.const(1)

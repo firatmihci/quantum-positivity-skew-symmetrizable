@@ -1,4 +1,4 @@
-"""Round three: QUANTUM certification of the whole span-vertex closure inside a ball.
+"""QUANTUM certification of the whole span-vertex closure inside a ball.
 Every chain used by the classical closure (r3closure2), in derivation order, is re-checked exactly in
 the quantum pattern with principal coefficients at S0 (r3qspan.qspan): exact identity, and each monomial
 has a host certified at an earlier step or an exact vertex certificate in the full lattice.

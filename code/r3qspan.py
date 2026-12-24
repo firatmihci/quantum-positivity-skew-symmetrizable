@@ -1,4 +1,4 @@
-"""Round three: EXACT QUANTUM span test along a rank-two chain (general3.md, Lemma F, Lemma V).
+"""EXACT QUANTUM span test along a rank-two chain (unpublished notes, Lemma F, Lemma V).
 
 Pattern: principal coefficients at S0 (Bt = [B; I], Lambda = [[0,-D],[D,B^T D]]), or coefficient-free
 when --free is given and B is invertible.  x = X_{i0;S0}.  W = S0 . p, chain P_ab(W), seeds t_k.

@@ -1,5 +1,5 @@
-"""Round three: span-vertex closure (r3closure2) on extra classes: the rank-three classes of sc18.py
-(where the round-two calculus was incomplete) and skew-symmetric classes with triple arrows (wild
+"""span-vertex closure (r3closure2) on extra classes: the rank-three classes of sc18.py
+(where an earlier version of the calculus was incomplete) and skew-symmetric classes with triple arrows (wild
 chains with equal widths).  Usage: python3 r3extra.py R [name-prefix ...]"""
 import sys
 from sc12 import CLASSES, skew_ok

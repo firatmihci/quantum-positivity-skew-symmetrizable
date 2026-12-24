@@ -1,4 +1,4 @@
-"""Round three: QUANTUM certificate of a span-vertex derivation (Theorem F', general3.md).
+"""QUANTUM certificate of a span-vertex derivation (Theorem F', unpublished notes).
 
 1. Classical closure (r3closure2) finds a derivation of the target seed T for x = x_{i0}(S0).
 2. The chains used (the derivation tree of T, in derivation order) are re-checked in the quantum

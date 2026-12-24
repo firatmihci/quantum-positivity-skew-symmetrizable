@@ -1,4 +1,4 @@
-"""Round three: re-check the 'not in span' chains of r3spanstat logs without the ball boundary
+"""re-check the 'not in span' chains of r3spanstat logs without the ball boundary
 (r3span2.span, chain extended up to Kmax steps each way, classical screen)."""
 import sys, re, ast
 from sc12 import CLASSES

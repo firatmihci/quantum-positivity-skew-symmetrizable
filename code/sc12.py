@@ -1,6 +1,6 @@
-"""Round two: fast exact test of (SC*) per pair (x, T), classical, coefficient free.
+"""fast exact test of (SC*) per pair (x, T), classical, coefficient free.
 
-New in round two (general2.md, Lemma A): for a seed W and directions a != b,
+Uses the support-condition lemma of the paper: for a seed W and directions a != b,
     SC_a in W[a]  <=>  SC_b in W[b]  <=>  NN(W; a, b):
     "no monomial of x in W has h_a < 0 and h_b < 0".
 So the inductive step of Tang's scheme at (W, a, b) is decided by the expansion of x in W alone.
@@ -288,7 +288,7 @@ def skew_ok(B, d):
 
 
 CLASSES = {
-  # round-one classes (validation: expect 2 rescued pairs and no blocked pair at L<=5 for the 2nd and 3rd)
+  # first test classes (validation: expect 2 rescued pairs and no blocked pair at L<=5 for the 2nd and 3rd)
   'Markov + isolated 3': ([[0, 2, -2, 0], [-2, 0, 2, 0], [2, -2, 0, 0], [0, 0, 0, 0]], [1, 1, 1, 1]),
   'Markov + 3->0': ([[0, 2, -2, -1], [-2, 0, 2, 0], [2, -2, 0, 0], [1, 0, 0, 0]], [1, 1, 1, 1]),
   'Markov + 0->3->1': ([[0, 2, -2, 1], [-2, 0, 2, -1], [2, -2, 0, 0], [-1, 1, 0, 0]], [1, 1, 1, 1]),
@@ -299,7 +299,7 @@ CLASSES = {
   'Markov D=2 + vertex D=3, 3->0': ([[0, 2, -2, -3], [-2, 0, 2, 0], [2, -2, 0, 0], [2, 0, 0, 0]], [2, 2, 2, 3]),
   'Markov D=3 + vertex D=2, 0->3': ([[0, 2, -2, 2], [-2, 0, 2, 0], [2, -2, 0, 0], [-3, 0, 0, 0]], [3, 3, 3, 2]),
   'Markov D=2 + vertex D=3, 0->3->1': ([[0, 2, -2, 3], [-2, 0, 2, -3], [2, -2, 0, 0], [-2, 2, 0, 0]], [2, 2, 2, 3]),
-  # (2,3,6) cyclic core, rank 4 extensions (sc8, unfinished in round one)
+  # (2,3,6) cyclic core, rank 4 extensions (sc8)
   'cyclic D=(2,3,6) rank 3': ([[0, 3, -6], [-2, 0, 4], [2, -2, 0]], [2, 3, 6]),
   'cyclic D=(2,3,6) + 3 (D_3=1), 3->0': ([[0, 3, -6, -1], [-2, 0, 4, 0], [2, -2, 0, 0], [2, 0, 0, 0]], [2, 3, 6, 1]),
   'cyclic D=(2,3,6) + 3 (D_3=3), 1->3': ([[0, 3, -6, 0], [-2, 0, 4, 1], [2, -2, 0, 0], [0, -1, 0, 0]], [2, 3, 6, 3]),

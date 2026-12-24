@@ -1,6 +1,6 @@
-"""Round two (continuation): the derivation calculus of Theorem 4' (general2.md section 6), finished.
+"""the derivation calculus of Theorem 4' (unpublished notes section 6), finished.
 
-Supersedes the unfinished sc14.py (same rules, faster: label permutations between neighbouring
+Replaces an earlier unfinished version (same rules, faster: label permutations between neighbouring
 seeds are precomputed, so rank-two chains are walked on the adjacency structure).
 
 Fix the base seed S0 and x = x_{i0}(S0).  Nodes: unlabelled seeds at exchange-graph distance <= R from

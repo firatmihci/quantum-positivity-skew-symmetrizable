@@ -1,4 +1,4 @@
-"""Round three: fast closure of the span-vertex calculus (Theorem F', general3.md).  Same rules as
+"""fast closure of the span-vertex calculus (Theorem F', unpublished notes).  Same rules as
 r3closure.py, but x is expanded ONCE in every seed of the ball (exact, by substitution along the BFS
 tree of representative words) and cluster values at random points modulo 2^61-1 are propagated
 numerically.  Classical coefficient-free screen.

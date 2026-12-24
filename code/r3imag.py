@@ -1,4 +1,4 @@
-"""Round three: is the quantum imaginary element G = M(1,-1) + M(-1,-1) + M(-1,2) of the rank-two
+"""is the quantum imaginary element G = M(1,-1) + M(-1,-1) + M(-1,2) of the rank-two
 pattern with B = [[0,-2],[3,0]], D = (3,2) (the element found in the rank-five chain decomposition,
 r3rank5q.py) positive in every seed of the chain?  Coefficient-free (B invertible), exact.
 G is expanded in t_k as N * Y^{-1} with N = G*M(1,1) (a polynomial in the cluster of W) and

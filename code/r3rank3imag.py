@@ -1,4 +1,4 @@
-"""Round three: a rank-three imaginary component.  Class 'acyclic core of cycle D=(2,3,1)'
+"""a rank-three imaginary component.  Class 'acyclic core of cycle D=(2,3,1)'
 (B = [[0,3,-1],[-2,0,1],[2,-3,0]], mutation-acyclic), x = x_2(S0), W = S0(2,0,1,2), chain {0,1}
 (b_01 b_10 = -6 at W, widths 2 and 3).  Exact classical and quantum (principal coefficients)
 span decomposition; prints x in W, the chain monomials and the residual; then checks positivity of

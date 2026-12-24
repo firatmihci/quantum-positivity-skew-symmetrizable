@@ -1,4 +1,4 @@
-"""Round two (continuation): print and independently verify a derivation certificate (sc16) for a seed.
+"""print and independently verify a derivation certificate (sc16) for a seed.
 The NN condition at every move used is re-checked with full Laurent polynomials (sc15 code, no
 tropical evaluation, no specialization).  Usage: python3 sc19.py R class-prefix i0 word(S0->T digits)"""
 import sys

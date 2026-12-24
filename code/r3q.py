@@ -1,4 +1,4 @@
-"""Round three: exact quantum computations in rank n with an extended exchange matrix (general3.md).
+"""exact quantum computations in rank n with an extended exchange matrix (unpublished notes).
 
 Berenstein-Zelevinsky conventions (as qr2.py): v = q^{1/2}, M(a)M(b) = v^{Lambda(a,b)} M(a+b),
 X_k' = M(-e_k + [b_k]_+) + M(-e_k + [-b_k]_+).  Elements: dict exponent -> {v-exponent: int}.

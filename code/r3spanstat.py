@@ -1,4 +1,4 @@
-"""Round three: how often does the span condition (Lemma F) fail?  For every chain inside the ball
+"""how often does the span condition (Lemma F) fail?  For every chain inside the ball
 of radius R and every initial cluster variable x, decide (classical screen, adaptive extension inside
 the ball) whether x is a combination of chain cluster monomials.  Failures are listed with the chain
 type (b_ab * b_ba at the base node and the widths d_a, d_b).  A failure 'inside the ball' can also mean

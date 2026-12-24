@@ -1,4 +1,4 @@
-"""Round three: adaptive rank-two SPAN test (general3.md, Lemma F), faster version of r3span.py.
+"""adaptive rank-two SPAN test (unpublished notes, Lemma F), faster version of r3span.py.
 
 x = x_{i0}(S0); W = S0 . p; chain P_ab(W), seeds t_k (k in Z, t_0 = W, t_1 = W[a], t_-1 = W[b]).
 x is expanded in t_k incrementally (exact substitution + exact division, integer coefficients).

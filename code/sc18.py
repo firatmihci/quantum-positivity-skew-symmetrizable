@@ -1,5 +1,5 @@
-"""Round two (continuation): derivation calculus (sc16, exact bivariate NN of sc17) on rank-three
-mutation-acyclic classes, where general.md's (SC*) fails (sc15 line 7).  Usage: python3 sc18.py R"""
+"""derivation calculus (sc16, exact bivariate NN of sc17) on rank-three
+mutation-acyclic classes, where the sign condition (SC*) fails (sc15 line 7).  Usage: python3 sc18.py R"""
 import sys, time
 import sc16, sc17
 from sc16 import Ball, analyse

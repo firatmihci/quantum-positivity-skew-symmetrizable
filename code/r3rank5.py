@@ -1,4 +1,4 @@
-"""Round three: the rank-five NN failure of general2.md §3 (matrix placed at T): exact residual of the
+"""the rank-five NN failure of unpublished notes §3 (matrix placed at T): exact residual of the
 span decomposition along P_ab(W).  Classical, exact (r3span.span_test)."""
 from sc15 import CASES, mutate_matrix
 from r3span import span_test

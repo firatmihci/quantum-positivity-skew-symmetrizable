@@ -1,4 +1,4 @@
-"""Round two: exact quantum rank-two computations with arbitrary frozen rows (check of Lemma B).
+"""exact quantum rank-two computations with arbitrary frozen rows (check of Lemma B).
 
 Berenstein-Zelevinsky conventions, v = q^{1/2}:  M(a) M(b) = v^{Lambda(a,b)} M(a+b),
 X_k' = M(-e_k + [b_k]_+) + M(-e_k + [-b_k]_+),  Lambda' = E^T Lambda E,  B' = E B F  (eps = +1).
@@ -107,7 +107,7 @@ def mutate_L(L, B, k):
 
 
 def compatible_lambda(Bt, D):
-    """integral skew Lambda with Bt^T Lambda = (N D  0) for some N >= 1 (construction of general2.md 4)."""
+    """integral skew Lambda with Bt^T Lambda = (N D  0) for some N >= 1 (construction of unpublished notes 4)."""
     m, n = len(Bt), len(Bt[0])
     # basis: columns of Bt, then e_n .. e_{m-1}
     P = [[Fraction(Bt[i][j]) for j in range(n)] + [Fraction(int(i == j)) for j in range(n, m)] for i in range(m)]

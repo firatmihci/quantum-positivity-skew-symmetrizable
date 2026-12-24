@@ -1,6 +1,6 @@
-"""Round two (continuation): independent exact re-verification of the (SC*) counterexamples of sc12.
+"""independent exact re-verification of the (SC*) counterexamples of sc12.
 
-Written from scratch; shares no code with sc.py ... sc14.py.  Classical, coefficient-free cluster
+Written from scratch; shares no code with the other programs.  Classical, coefficient-free cluster
 variables are computed as full Laurent polynomials with integer coefficients (exact division with
 an integrality assertion).  Cluster variables are compared as Laurent polynomials in the base seed
 T (no g-vectors, no tropical evaluation).
@@ -13,7 +13,7 @@ For a pair (x, T) given by a word u read T -> S0 (x = the variable created by th
        NN(W; a, b)  : no monomial of x in W with h_a < 0 and h_b < 0,
        SC_a(W[a])   : every monomial of x in W[a] with h_a > 0 has h_b >= 0,
        SC_b(W[b])   : every monomial of x in W[b] with h_b > 0 has h_a >= 0.
-     Lemma A (general2.md) predicts NN = SC_a = SC_b.  The pair is BLOCKED if all are False for every geodesic.
+     Lemma A (unpublished notes) predicts NN = SC_a = SC_b.  The pair is BLOCKED if all are False for every geodesic.
 Usage: python3 sc15.py            (runs the built-in list of claimed blocked pairs)
 """
 import sys, time, itertools

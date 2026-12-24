@@ -1,4 +1,4 @@
-"""Round three: d-vectors (denominators) of the quantum imaginary element G (type (2,3), r3imag.py) in the
+"""d-vectors (denominators) of the quantum imaginary element G (type (2,3), r3imag.py) in the
 chain seeds t_k, and positivity, to compare with the Lee-Li-Rupel-Zelevinsky nonpositive greedy element
 X[3,4] of type (2,3)."""
 import sys

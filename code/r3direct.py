@@ -1,5 +1,5 @@
-"""Round three: direct exact quantum check of positivity of x = X_{i0;S0} in the seeds that the
-round-two calculus could not derive (general2.md §8), principal coefficients at S0, and
+"""direct exact quantum check of positivity of x = X_{i0;S0} in the seeds that the
+earlier version of the calculus could not derive (unpublished notes §8), principal coefficients at S0, and
 coefficient-free when B is invertible."""
 import time
 from sc12 import CLASSES

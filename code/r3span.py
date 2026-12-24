@@ -1,4 +1,4 @@
-"""Round three: the rank-two SPAN test (general3.md, Lemma F).
+"""the rank-two SPAN test (unpublished notes, Lemma F).
 
 For a cluster variable x = x_{i0}(S0), a seed W (word p from S0) and labels a, b, decide whether x is a
 Z-linear combination of cluster monomials of the rank-two chain P_ab(W) (other directions frozen,
