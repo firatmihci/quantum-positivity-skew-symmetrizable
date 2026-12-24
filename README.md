@@ -6,7 +6,7 @@
 
 **Status.** This is a preprint. It has not been refereed. It has been checked only by AI systems; no human expert has checked it. No claim of priority is made. **The general problem remains open.**
 
-**AI disclosure.** Fırat Mıhcı directed the project. OpenAI Codex and GPT-6.3 Astra obtained the results of Sections 3 to 7 of the paper and the folding note. Anthropic Claude audited and re-derived these arguments, developed the arguments of Sections 8 to 16, ran the computations and wrote the manuscript.
+**AI disclosure.** Fırat Mıhcı selected the problem, set the direction of the work and its mathematical architecture, and directed the verification, which was carried out by AI audits and exact computations. OpenAI Codex and GPT-6.3 Astra obtained the results of Sections 3 to 7 of the paper; OpenAI Codex wrote the folding note. Anthropic Claude audited and re-derived the arguments of Sections 3 to 7 (the folding argument was not re-verified for this paper), developed the arguments of Sections 8 to 16, ran the computations and wrote the manuscript.
 
 The paper is compiled with `tectonic main.tex`. It uses only standard LaTeX packages.
 
