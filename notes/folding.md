@@ -1,6 +1,6 @@
 # A folding identity for quantum Laurent coefficients
 
-Research draft • 2026-12-13 • [ProofAtlas 459](https://www.proofatlas.ai/open-problems/)
+Research note, 13 December 2026, by OpenAI Codex. Not refereed, and not re-verified line by line for the accompanying paper.
 
 The question concerns Laurent positivity for every cluster monomial in the ordinary Berenstein–Zelevinsky quantum pattern. The following reduction proves a family of cases in arbitrary rank. It requires a divisibility assumption on the principal matrix. We do not know how to omit that assumption.
 
@@ -94,8 +94,6 @@ $$
 $$
 fails the condition at entry $(1,2)$. This only shows that the stated divisibility criterion is insufficient for the general question. The positivity assertion for this particular matrix could follow by other methods.
 
-The [checks](blocks.py) compare the first eight coefficients in (1) in 1,440 cases including negative charges. They also compare separately computed truncated principal-coefficient expansions in the original and lifted lattices on 267 paths, using the extra frozen shifts. See [output](blocks.log) and [transfer code](search.py). The numerical checks use the same quantum binomial formula on both sides. They test the folding, not the published positivity theorem. In the principal-coefficient tests the sign of each c-vector is used to choose the expanding direction in (2), with the analogous signed E. Then all increments in initial coefficient degrees are nonnegative by sign coherence, so componentwise truncation is exact there.
+The checks made with this note (programs not included here) compare the first eight coefficients in (1) in 1,440 cases including negative charges. They also compare separately computed truncated principal-coefficient expansions in the original and lifted lattices on 267 paths, using the extra frozen shifts. The numerical checks use the same quantum binomial formula on both sides. They test the folding, not the published positivity theorem. In the principal-coefficient tests the sign of each c-vector is used to choose the expanding direction in (2), with the analogous signed E. Then all increments in initial coefficient degrees are nonnegative by sign coherence, so componentwise truncation is exact there.
 
 Related work includes [Tang on the rank-three case](https://arxiv.org/abs/2609.30387), [Yang and Ye on generalized seeds with compatibility integers one](https://arxiv.org/abs/2611.00991), and [Nakanishi's examples of nonpositive theta coefficients](https://arxiv.org/abs/2202.01588). General theta functions are not required to be cluster monomials. This note makes no priority claim for the special case.
-
-The exploratory search was separate. The five recorded runs in [run.sh](run.sh) tested 43,490 rank-four paths after skipping large intermediate matrices and charges. They found no negative coefficient among 1,058,800 nonzero polynomials in the retained degree boxes, with repeats possible. These finite samples leave higher orders and other paths undecided.
