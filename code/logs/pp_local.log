@@ -1,0 +1,12 @@
+(I) cases 265 failures 0
+(II) d=1 e=2 K=2 H=7: letters 2 negative 0 nonint 0 
+(II) d=1 e=2 K=4 H=6: letters 44 negative 0 nonint 0 
+(II) d=1 e=2 K=6 H=5: letters 83 negative 0 nonint 0 
+(II) d=2 e=4 K=4 H=6: letters 2 negative 0 nonint 0 
+(II) d=1 e=4 K=4 H=6: letters 9 negative 0 nonint 0 
+(II) d=1 e=3 K=3 H=6: letters 4 negative 0 nonint 0 
+(II) d=3 e=1 K=6 H=5: letters 51 negative 0 nonint 0 
+(II) d=2 e=6 K=6 H=5: letters 4 negative 0 nonint 0 
+(II) d=2 e=2 K=4 H=6: letters 6 negative 0 nonint 0 
+(II) d=2 e=3 K=6 H=5: letters 22 negative 3 nonint 0 first ((1, 1), 1, {-2: '1', 0: '-1', 2: '1'})
+(II) d=1 e=6 K=6 H=6: letters 36 negative 0 nonint 0 
